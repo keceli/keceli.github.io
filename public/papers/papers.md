@@ -22,13 +22,6 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 - **Summary:** AskALCF is an agentic log-analysis and improvement pipeline for a production HPC user-support assistant that diagnoses whether each failure comes from missing knowledge, retrieval, prompting, model behavior, or tool execution and routes it to a repair, cutting unattributable failures from 41.4% to 14.2% across 2,174 support turns.
 - **Keywords:** HPC user support, retrieval-augmented generation, agentic AI, failure attribution, self-improving systems, ALCF
 
-### `2026_das_fireaid_alaska_ai_talent.pdf`
-- **Title:** Igniting Alaska's AI Future: Developing Alaska's AI Talent Through Wildfire Analysis
-- **Authors:** Arghya Das, Murat Keçeli, Orion Sky Lawlor, Liam Forbes, Tanwi Mallick, Kevin Galloway, Jennifer S. Delamere, Lynda McGylvari
-- **Venue:** Zenodo (2026), doi:10.5281/zenodo.20529462
-- **Summary:** Describes the DOE RENEW-funded FireAID partnership between the University of Alaska Fairbanks and Argonne, in which sixteen students across Alaska received layered, hands-on AI training while building a prototype wildfire-analysis framework that integrates multimodal data, analytical tools, and prompt engineering.
-- **Keywords:** workforce development, AI education, wildfire analysis, Alaska, DOE RENEW, high-performance computing
-
 ### `2026_zhang_petscagent_bench.pdf`
 - **Title:** An Agentic Evaluation Framework for AI-Generated Scientific Code in PETSc
 - **Authors:** Hong Zhang, Barry Smith, Satish Balay, Le Chen, Murat Keçeli, Lois Curfman McInnes, Junchao Zhang

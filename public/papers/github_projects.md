@@ -315,4 +315,4 @@ Owners with 1–2 stray commits that are downstream forks of PETSc/SLEPc/NWChem 
 | ML potentials for 2D materials | GAP 2D 2023, graphene expansion 2021, MoS2/MoSe2 2025, MXene 2018 | 2DM-GAP |
 | Eigensolvers & exascale software | SIPs 2016, SIESTA-SIPs 2018, ELSI 2020, VALENCE 2019, NWChemEx review 2021, PluginPlay 2023 | petSCF, SLEPc-SIPs, siesta-sips, inertia, NWChemEx/*, VALENCE |
 | AI assistants for HPC | PETSc AI assistants 2025, PETSc agent workflows 2026, PETScAgent-Bench 2026, AskHPC 2025, AskALCF 2026, EAIRA 2025 | user-guides, HPCBot, drdoc, ArgoAgent, ArgoTools, Trivium, ALCF-Dashboard |
-| Education & energy justice | Intro to HPC Bootcamp 2024, FireAID Alaska AI talent 2026 | IntroductionToHPCBootcamp, AgenticCodingTutorial, test-pgmol, QuMol, AI4EnergyJustice/Tutorials, AI-Justice, AI-tools-for-science |
+| Education & energy justice | Intro to HPC Bootcamp 2024 | IntroductionToHPCBootcamp, AgenticCodingTutorial, test-pgmol, QuMol, AI4EnergyJustice/Tutorials, AI-Justice, AI-tools-for-science |

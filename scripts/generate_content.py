@@ -45,7 +45,6 @@ TOPICS = {
 PAPER_MAP = {
     "2026_adepu_pif_boc_osn_membranes": (None, "materials", False, "journal"),
     "2026_jiang_askalcf": ("ai-assistants-hpc", "assistants", True, "conference"),
-    "2026_das_fireaid_alaska_ai_talent": ("education-outreach", "education", False, "report"),
     "2026_zhang_petscagent_bench": ("ai-assistants-hpc", "assistants", True, "preprint"),
     "2026_pham_chemgraph": ("chemgraph-agents", "agents", True, "journal"),
     "2026_yan_nanocarbons_extreme_conditions": ("ml-potentials-2d-materials", "mlp", True, "journal"),
@@ -122,7 +121,6 @@ TOPIC_AREAS = {
 }
 PAPER_AREAS = {
     "2026_adepu_pif_boc_osn_membranes": ["hpc"],
-    "2026_das_fireaid_alaska_ai_talent": ["ai", "hpc"],
     "2026_yan_nanocarbons_extreme_conditions": ["ai", "hpc", "quantum"],
     "2026_elliott_nickel_oxidative_addition_ml": ["ai", "hpc", "quantum"],
     "2026_tummalapalli_ensemblelauncher": ["hpc", "ai"],
