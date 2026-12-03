@@ -43,6 +43,10 @@ TOPICS = {
 
 # stem: (project slug, topic key, featured, type)
 PAPER_MAP = {
+    "2026_adepu_pif_boc_osn_membranes": (None, "materials", False, "journal"),
+    "2026_jiang_askalcf": ("ai-assistants-hpc", "assistants", True, "conference"),
+    "2026_das_fireaid_alaska_ai_talent": ("education-outreach", "education", False, "report"),
+    "2026_zhang_petscagent_bench": ("ai-assistants-hpc", "assistants", True, "preprint"),
     "2026_pham_chemgraph": ("chemgraph-agents", "agents", True, "journal"),
     "2026_yan_nanocarbons_extreme_conditions": ("ml-potentials-2d-materials", "mlp", True, "journal"),
     "2026_elliott_nickel_oxidative_addition_ml": ("photocarboxylation", "materials", True, "preprint"),
@@ -84,6 +88,7 @@ PAPER_MAP = {
 }
 
 PAPER_CODE = {
+    "2026_zhang_petscagent_bench": "https://github.com/petsc/petscagent-bench",
     "2026_pham_chemgraph": "https://github.com/argonne-lcf/ChemGraph",
     "2026_grizzi_chemgraph_xanes": "https://github.com/argonne-lcf/ChemGraph",
     "2023_kocabas_gap_2d_thermal_properties": "https://github.com/AI4Materials/2DM-GAP",
@@ -116,6 +121,8 @@ TOPIC_AREAS = {
     "bec": ["quantum"],
 }
 PAPER_AREAS = {
+    "2026_adepu_pif_boc_osn_membranes": ["hpc"],
+    "2026_das_fireaid_alaska_ai_talent": ["ai", "hpc"],
     "2026_yan_nanocarbons_extreme_conditions": ["ai", "hpc", "quantum"],
     "2026_elliott_nickel_oxidative_addition_ml": ["ai", "hpc", "quantum"],
     "2026_tummalapalli_ensemblelauncher": ["hpc", "ai"],
@@ -163,6 +170,19 @@ SOFTWARE_FEATURED = {
 }
 
 SOFTWARE_SKIP_THEMES = {"10"}  # personal utilities and website
+
+# Catalogued repositories that are deliberately not shown on the Software page
+# (they were removed from the site before this list existed; keep them off).
+SOFTWARE_EXCLUDE = {
+    "keceli/AITools4Science",
+    "argonne-lcf/ArgoTools",
+    "keceli/chemdash",
+    "keceli/IodineAgent",
+    "keceli/MLP",
+    "keceli/NickelAgent",
+    "keceli/qparser",
+    "keceli/xpyz",
+}
 
 ARXIV_RE = re.compile(r"arXiv:(\d{4}\.\d{4,5})")
 DOI_RE = re.compile(r"doi:\s*(10\.\S+)")
@@ -294,6 +314,8 @@ def write_software(dry: bool):
             continue
         for m in SW_LINE.finditer(body):
             full = m.group("name")
+            if full in SOFTWARE_EXCLUDE:
+                continue
             slug = full.split("/")[-1].lower()
             if slug in seen_slugs:
                 slug = full.replace("/", "-").lower()

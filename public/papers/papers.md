@@ -8,6 +8,34 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 
 ## 2026
 
+### `2026_adepu_pif_boc_osn_membranes.pdf`
+- **Title:** Microporous N-Boc-functionalized poly(isatin fluorene) thin-film composite membranes for hydrocarbon separations
+- **Authors:** Vivek Adepu, Hongxing Kang, Alison R. Biery, Toheeb O. Balogun, Murat Keçeli, Álvaro Vázquez-Mayagoitia, Lauren Valentino, Meltem Urgun-Demirtas, Chaoyi Ba
+- **Venue:** Journal of Membrane Science 764, 126441 (2027; online 2026), doi:10.1016/j.memsci.2026.126441
+- **Summary:** Introduces N-Boc-functionalized poly(isatin fluorene) as a solution-processable selective layer for organic-solvent-nanofiltration membranes, with molecular dynamics simulations supporting its high free volume, and shows tunable permeance–selectivity for fractionating a nine-component synthetic crude oil that is competitive with commercial membranes.
+- **Keywords:** organic solvent nanofiltration, polymer membranes, hydrocarbon separations, free volume, molecular dynamics, thin-film composite
+
+### `2026_jiang_askalcf.pdf`
+- **Title:** AskALCF: A Self-Improving Agentic System for Intelligent HPC User Support
+- **Authors:** Jingyan Jiang, Akhilesh Bondapalli, Krishna Rauniyar, Murat Keçeli, Yasaman Ghadar, Haritha Siddabathuni Som, Venkatram Vishwanath, Michael E. Papka, Rong Ge, Huihuo Zheng
+- **Venue:** HUST 2026: 13th International Workshop on HPC User Support Tools, SC26 Workshops (2026), arXiv:2611.15700
+- **Summary:** AskALCF is an agentic log-analysis and improvement pipeline for a production HPC user-support assistant that diagnoses whether each failure comes from missing knowledge, retrieval, prompting, model behavior, or tool execution and routes it to a repair, cutting unattributable failures from 41.4% to 14.2% across 2,174 support turns.
+- **Keywords:** HPC user support, retrieval-augmented generation, agentic AI, failure attribution, self-improving systems, ALCF
+
+### `2026_das_fireaid_alaska_ai_talent.pdf`
+- **Title:** Igniting Alaska's AI Future: Developing Alaska's AI Talent Through Wildfire Analysis
+- **Authors:** Arghya Das, Murat Keçeli, Orion Sky Lawlor, Liam Forbes, Tanwi Mallick, Kevin Galloway, Jennifer S. Delamere, Lynda McGylvari
+- **Venue:** Zenodo (2026), doi:10.5281/zenodo.20529462
+- **Summary:** Describes the DOE RENEW-funded FireAID partnership between the University of Alaska Fairbanks and Argonne, in which sixteen students across Alaska received layered, hands-on AI training while building a prototype wildfire-analysis framework that integrates multimodal data, analytical tools, and prompt engineering.
+- **Keywords:** workforce development, AI education, wildfire analysis, Alaska, DOE RENEW, high-performance computing
+
+### `2026_zhang_petscagent_bench.pdf`
+- **Title:** An Agentic Evaluation Framework for AI-Generated Scientific Code in PETSc
+- **Authors:** Hong Zhang, Barry Smith, Satish Balay, Le Chen, Murat Keçeli, Lois Curfman McInnes, Junchao Zhang
+- **Venue:** arXiv:2603.15976 (2026)
+- **Summary:** PETScAgent-Bench is a multidimensional benchmark and agent-based framework whose 14-evaluator pipeline (correctness, performance, code quality, algorithmic appropriateness, and library conventions) judges whether AI-generated PETSc code uses the library as an expert would, with A2A and MCP enabling black-box evaluation of coding agents.
+- **Keywords:** PETSc, code generation, LLM agents, benchmark, A2A, MCP, scientific software evaluation
+
 ### `2026_elliott_nickel_oxidative_addition_ml.pdf`
 - **Title:** Data-Driven Discovery of Structure–Reactivity Relationships in Oxidative Addition at Zerovalent Nickel Centers
 - **Authors:** Sarah N. Elliott, Rosmi Reji, Qingzhi Chen, Xin Zheng, Simah Riaz, Xiaoli Yan, Thang Pham, Eliu Huerta, Ksenija D. Glusac, Murat Keçeli
@@ -18,7 +46,7 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 ### `2026_yan_nanocarbons_extreme_conditions.pdf`
 - **Title:** From atomistic models to machine learning: Predictive design of nanocarbons under extreme conditions
 - **Authors:** Xiaoli Yan, Millicent A. Firestone, Murat Keçeli, Santanu Chaudhuri, Eliu Huerta
-- **Venue:** Carbon 252, 121366 (2026), doi:10.1016/j.carbon.2026.121366
+- **Venue:** Carbon 252, 121366 (2026), arXiv:2603.18316, doi:10.1016/j.carbon.2026.121366
 - **Altmetric:** https://www.altmetric.com/details/191382152
 - **Summary:** Uses GPU-accelerated ReaxFF reactive molecular dynamics to follow the graphitization and remodeling of detonation nanodiamonds along quench and pressure-release trajectories, and trains a machine-learning model that predicts the resulting nanocarbon structure for a given temperature–pressure path in a fraction of a second.
 - **Keywords:** nanodiamond, nanocarbons, carbon nano-onions, reactive molecular dynamics, ReaxFF, extreme conditions, machine learning, GPU
@@ -48,7 +76,7 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 
 ### `2026_tummalapalli_ensemblelauncher.pdf`
 - **Title:** Overcoming Orchestration Bottlenecks at Exascale: A Decentralized, Policy-Driven Approach for Sim-AI Ensembles
-- **Authors:** Harikrishna Tummalapalli, Christine M. Simpson, Riccardo Balin, Vitali A. Morozov, Thang D. Pham, Murat Keçeli, Thomas D. Uram, et al.
+- **Authors:** Harikrishna Tummalapalli, Christine M. Simpson, Riccardo Balin, Vitali A. Morozov, Thang D. Pham, Murat Keçeli, Thomas D. Uram
 - **Venue:** arXiv:2607.12211 (2026)
 - **Summary:** EnsembleLauncher is a recursively hierarchical, fully decentralized workflow orchestrator with a programmable scheduling-policy interface that scales heterogeneous simulation–AI ensembles on the Aurora exascale system.
 - **Keywords:** workflow orchestration, exascale, Aurora, simulation-AI ensembles, decentralized scheduling, HPC

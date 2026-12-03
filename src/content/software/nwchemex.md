@@ -4,7 +4,7 @@ fullName: "NWChemEx/NWChemEx"
 summary: "Top-level user-facing NWChemEx repository; plus contributions to TensorWrapper, NWXCMake, Utilities, ChemCache, Integrals, and CI configuration."
 repo: "https://github.com/NWChemEx/NWChemEx"
 language: "Python"
-stars: 16
+stars: 17
 years: "2018–2026"
 commits: 294
 role: "contributor"

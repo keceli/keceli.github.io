@@ -1,6 +1,6 @@
 # GitHub projects catalog — github.com/keceli
 
-Snapshot of public GitHub activity for **Murat Keçeli** (`keceli`, Argonne National Laboratory), assembled on 2026-09-10 from the public GitHub API. Scope: 40 original repositories under `keceli` (61 forks omitted), plus repositories in organizations where public commits authored by `keceli` were found (~3,000 public commits across ~131 repositories; the 2017–2019 window was capped at 1,000 results by the API, so counts there are lower bounds). Commit counts are approximate and cover public repositories only; private organization work is not visible.
+Snapshot of public GitHub activity for **Murat Keçeli** (`keceli`, Argonne National Laboratory), assembled on 2026-09-10 from the public GitHub API and updated on 2026-12-03 (new repositories, star counts, and active years). Scope: 40 original repositories under `keceli` (61 forks omitted), plus repositories in organizations where public commits authored by `keceli` were found (~3,000 public commits across ~131 repositories; the 2017–2019 window was capped at 1,000 results by the API, so counts there are lower bounds). Commit counts are approximate and cover public repositories only; private organization work is not visible.
 
 Each entry: repository · primary language · stars · active years · approximate commit count · one-sentence summary · keywords. Grouped by research theme so that the groups can map directly onto project pages of the research-hub website. Organizations with public membership: Autonomous-Scientific-Agents, PACChem, VALENCE-software; other organizations below are inferred from commit history.
 
@@ -10,7 +10,7 @@ Each entry: repository · primary language · stars · active years · approxima
 
 Flagship, current work: LLM agents that plan, run, and validate atomistic simulations, and the infrastructure (benchmarks, leaderboards, data agents) around them.
 
-- **[argonne-lcf/ChemGraph](https://github.com/argonne-lcf/ChemGraph)** · Python · ★153 · 2024–2026 · ~283 commits by keceli · project lead/maintainer
+- **[argonne-lcf/ChemGraph](https://github.com/argonne-lcf/ChemGraph)** · Python · ★175 · 2024–2026 · ~283 commits by keceli · project lead/maintainer
   Agentic framework connecting natural-language requests to molecular construction, simulation (ASE, MACE, RDKit, and external QC codes), analysis, and reporting through LangGraph tools, a CLI, a Streamlit UI, and an MCP server; the software behind the Communications Chemistry 2026 paper and the ChemGraph-XANES and multi-agent screening extensions.
   *Keywords:* agentic AI, LLM agents, LangGraph, MCP, ASE, MACE, computational chemistry workflows
 - **[Autonomous-Scientific-Agents/chemgraph-leaderboard](https://github.com/Autonomous-Scientific-Agents/chemgraph-leaderboard)** · Python · ★3 · 2026–2026
@@ -28,21 +28,31 @@ Flagship, current work: LLM agents that plan, run, and validate atomistic simula
 - **[keceli/NickelAgent](https://github.com/keceli/NickelAgent)** · Python · ★0 · 2026–2026
   A2A 'green agent' template for evaluating chemistry benchmarks on the AgentBeats platform.
   *Keywords:* A2A protocol, AgentBeats, benchmark evaluation
-- **[petsc/petscagent-bench](https://github.com/petsc/petscagent-bench)** · Python · ★6 · 2025–2026 · ~4 commits by keceli · contributor
+- **[petsc/petscagent-bench](https://github.com/petsc/petscagent-bench)** · Python · ★8 · 2025–2026 · ~4 commits by keceli · contributor
   Agentified evaluation framework, built on A2A and MCP, for benchmarking code-generation agents that write PETSc programs.
   *Keywords:* PETSc, code-generation agents, A2A, MCP, benchmark
-- **[globus-labs/mof-generation-at-scale](https://github.com/globus-labs/mof-generation-at-scale)** · Python · ★30 · 2023–2026 · ~2 commits by keceli · contributor
+- **[globus-labs/mof-generation-at-scale](https://github.com/globus-labs/mof-generation-at-scale)** · Python · ★29 · 2023–2026 · ~2 commits by keceli · contributor
   HPC workflow that couples generative AI with simulation to design new metal–organic frameworks at scale.
   *Keywords:* MOFs, generative AI, HPC workflows, materials discovery
+- **[Autonomous-Scientific-Agents/ChemGraphSafe](https://github.com/Autonomous-Scientific-Agents/ChemGraphSafe)** · Python · ★1 · 2026–2026 · ~8 commits by keceli · contributor
+  Research starter for safety triage of requests to chemistry agents (ALLOW, REVIEW, or BLOCK) with adapters for several LLM back ends; an Open Scientific Intelligence (OSI) Hackathon 2026 project and the first milestone toward a safety layer for ChemGraph.
+  *Keywords:* AI safety, request triage, chemistry agents, ChemGraph, hackathon
+- **[Autonomous-Scientific-Agents/chemgraph-env](https://github.com/Autonomous-Scientific-Agents/chemgraph-env)** · Python · ★0 · 2026–2026 · ~1 commits by keceli · contributor
+  Maintainer toolkit for building shared ChemGraph + ASE + MACE + tblite environments on ALCF's Crux, Polaris, and Aurora systems.
+  *Keywords:* ChemGraph, software environments, ALCF, Aurora, Polaris
+- **[keceli/MLIP-Weight-Programming](https://github.com/keceli/MLIP-Weight-Programming)** · HTML · ★0 · 2026–2026
+  Pilot study of whether a language-model agent can repair a known failure of the MACE-OFF23 machine-learning potential for halogenated dimers and liquids by reading and editing its weights directly, without gradients, checked against DFT and CCSD(T) references.
+  *Keywords:* weight-space programming, LLM agents, MACE, machine-learning potentials, halogen interactions
+
 
 ## 2. Interactive Quantum Chemistry (IQC) and molecular data infrastructure
 
 High-throughput quantum-chemistry data generation and the tooling to identify, store, and explore the results.
 
-- **[Autonomous-Scientific-Agents/IQC](https://github.com/Autonomous-Scientific-Agents/IQC)** · Python · ★6 · 2024–2026 · ~242 commits by keceli · project lead/maintainer
+- **[Autonomous-Scientific-Agents/IQC](https://github.com/Autonomous-Scientific-Agents/IQC)** · Python · ★7 · 2024–2026 · ~242 commits by keceli · project lead/maintainer
   Python framework for running quantum-chemistry workflows (single-point energies, geometry optimization, frequencies, thermochemistry) at scale with QC codes and machine-learned potentials (MACE, FAIRChem UMA), writing Parquet datasets for downstream analysis.
   *Keywords:* quantum chemistry, high-throughput, thermochemistry, MLIP, MACE, UMA, Parquet
-- **[Autonomous-Scientific-Agents/IQC-Dashboard](https://github.com/Autonomous-Scientific-Agents/IQC-Dashboard)** · Jupyter Notebook · ★1 · 2025–2026 · ~67 commits by keceli
+- **[Autonomous-Scientific-Agents/IQC-Dashboard](https://github.com/Autonomous-Scientific-Agents/IQC-Dashboard)** · Jupyter Notebook · ★2 · 2025–2026 · ~67 commits by keceli
   Streamlit + DuckDB dashboard (live at iqc-dashboard.streamlit.app) for browsing, filtering, and 3D-visualizing large IQC result sets molecule by molecule.
   *Keywords:* Streamlit, DuckDB, data visualization, 3D molecular viewer
 - **[Autonomous-Scientific-Agents/HashMol3D](https://github.com/Autonomous-Scientific-Agents/HashMol3D)** · Python · ★1 · 2026–2026 · ~34 commits by keceli · project lead/maintainer
@@ -57,6 +67,16 @@ High-throughput quantum-chemistry data generation and the tooling to identify, s
 - **[keceli/chemdash](https://github.com/keceli/chemdash)** · Jupyter Notebook · ★0 · 2018–2020
   Jupyter/Binder notebook dashboard for exploring chemistry datasets.
   *Keywords:* Jupyter, dashboard, chemistry data
+- **[Autonomous-Scientific-Agents/Chemical-Space-Explorer](https://github.com/Autonomous-Scientific-Agents/Chemical-Space-Explorer)** · HTML · ★0 · 2026–2026 · ~37 commits by keceli
+  Estimates how many chemically stable molecules exist for a chosen set of elements at each size (GDB conventions: neutral, closed-shell, constitutional isomers), with an interactive web explorer of chemical space.
+  *Keywords:* chemical space, molecular enumeration, GDB, combinatorics, visualization
+- **[keceli/claude-pgmol](https://github.com/keceli/claude-pgmol)** · HTML · ★0 · 2026–2026
+  Python package that finds a molecule's Schoenflies point group from XYZ coordinates, also compiled to WebAssembly for an in-browser 3D view of the symmetry elements.
+  *Keywords:* point groups, molecular symmetry, WebAssembly, XYZ
+- **[Autonomous-Scientific-Agents/Chemical-Name-Extractor](https://github.com/Autonomous-Scientific-Agents/Chemical-Name-Extractor)** · Shell · ★0 · 2026–2026 · ~2 commits by keceli
+  Pipeline design for finding chemical names in text and mapping each to a PubChem CID, InChIKey, and SMILES, using a dictionary built from open databases plus named-entity recognition and OPSIN for unseen names.
+  *Keywords:* chemical named-entity recognition, text mining, PubChem, InChIKey, OPSIN
+
 
 ## 3. Automated thermochemistry and combustion kinetics
 
@@ -86,6 +106,10 @@ Predecessors of IQC: automated generation of thermochemical data for combustion 
 - **[keceli/MLP](https://github.com/keceli/MLP)** · Dockerfile · ★0 · 2021–2021
   Container recipes and notes for machine-learning-potential toolchains.
   *Keywords:* machine-learning potentials, containers
+- **[molssi-ai/xnn](https://github.com/molssi-ai/xnn)** · Python · ★11 · 2026–2026 · ~1 commits by keceli · contributor
+  MolSSI library that puts accelerated neural-network interatomic potentials for molecules and materials behind one PyTorch interface.
+  *Keywords:* neural-network potentials, PyTorch, MolSSI, machine-learning interatomic potentials
+
 
 ## 5. Parallel eigensolvers and electronic-structure software (PETSc/SLEPc, NWChemEx)
 
@@ -124,10 +148,10 @@ Scalable linear algebra and software architecture for exascale quantum chemistry
 - **[NWChemEx/SimDE](https://github.com/NWChemEx/SimDE)** · C++ · ★0 · 2019–2026 · ~30 commits by keceli · contributor
   Simulation development environment / SDK defining the property types and module APIs of NWChemEx.
   *Keywords:* NWChemEx, SDK, property types
-- **[NWChemEx/NWChemEx](https://github.com/NWChemEx/NWChemEx)** · Python · ★16 · 2018–2026 · ~294 commits by keceli · contributor
+- **[NWChemEx/NWChemEx](https://github.com/NWChemEx/NWChemEx)** · Python · ★17 · 2018–2026 · ~294 commits by keceli · contributor
   Top-level user-facing NWChemEx repository; plus contributions to TensorWrapper, NWXCMake, Utilities, ChemCache, Integrals, and CI configuration.
   *Keywords:* NWChemEx, exascale quantum chemistry, CMake, CI
-- **[m-a-d-n-e-s-s/madness](https://github.com/m-a-d-n-e-s-s/madness)** · C++ · ★220 · 2014–2026 · ~30 commits by keceli · contributor
+- **[m-a-d-n-e-s-s/madness](https://github.com/m-a-d-n-e-s-s/madness)** · C++ · ★223 · 2014–2026 · ~30 commits by keceli · contributor
   Multiresolution Adaptive Numerical Environment for Scientific Simulation; contributions to build/CI and integration work.
   *Keywords:* MADNESS, multiresolution, numerical methods, C++
 - **[VALENCE-software/VALENCE](https://github.com/VALENCE-software/VALENCE)** · Fortran · ★8 · 2018–2022 · ~36 commits by keceli · co-developer
@@ -139,7 +163,7 @@ Scalable linear algebra and software architecture for exascale quantum chemistry
 
 ## 6. AI assistants for HPC and scientific software (LLM tooling at ALCF/Argonne)
 
-- **[argonne-lcf/user-guides](https://github.com/argonne-lcf/user-guides)** · HTML · ★31 · 2021–2026 · ~258 commits by keceli · major contributor
+- **[argonne-lcf/user-guides](https://github.com/argonne-lcf/user-guides)** · HTML · ★32 · 2021–2026 · ~258 commits by keceli · major contributor
   ALCF systems user documentation (Aurora, Polaris, AI testbeds); one of the most heavily edited repositories in this history and the knowledge base behind AskHPC/HPCBot.
   *Keywords:* ALCF, HPC documentation, Aurora, Polaris, MkDocs
 - **[argonne-lcf/HPCBot](https://github.com/argonne-lcf/HPCBot)** · Jupyter Notebook · ★3 · 2024–2025 · ~9 commits by keceli
@@ -166,6 +190,10 @@ Scalable linear algebra and software architecture for exascale quantum chemistry
 - **[keceli/NinjaParser](https://github.com/keceli/NinjaParser)** · Python · ★0 · 2022–2022
   Parses `.ninja_log` build logs and reports the slowest build targets.
   *Keywords:* build tooling, ninja, developer productivity
+- **[Autonomous-Scientific-Agents/Trivium](https://github.com/Autonomous-Scientific-Agents/Trivium)** · Python · ★0 · 2026–2026 · ~10 commits by keceli
+  Adaptive, grounded question generation that turns documents or a topic into question banks with short, gradable answers and supporting evidence, for trivia and for evaluating RAG systems.
+  *Keywords:* RAG evaluation, question generation, knowledge graphs, benchmarks
+
 
 ## 7. HPC usability: Jupyter, containers, workflows
 
@@ -181,12 +209,16 @@ Scalable linear algebra and software architecture for exascale quantum chemistry
 - **[keceli/mpi_benchmark](https://github.com/keceli/mpi_benchmark)** · — · ★1 · 2018–2019
   Exploration of Docker/Shifter/Singularity containers for HPC with MPI benchmarks; companion recipes in `container`, `container_nwchem`, and `mopac_container`.
   *Keywords:* containers, Singularity, Shifter, MPI, HPC
-- **[argonne-lcf/balsam](https://github.com/argonne-lcf/balsam)** · Python · ★85 · 2018–2025 · ~8 commits by keceli · contributor
+- **[argonne-lcf/balsam](https://github.com/argonne-lcf/balsam)** · Python · ★87 · 2018–2026 · ~8 commits by keceli · contributor
   High-throughput workflow and job automation for HPC; small contributions.
   *Keywords:* workflows, HPC automation
-- **[argonne-lcf/ai-science-training-series](https://github.com/argonne-lcf/ai-science-training-series)** · Jupyter Notebook · ★239 · 2021–2025 · ~7 commits by keceli · contributor
+- **[argonne-lcf/ai-science-training-series](https://github.com/argonne-lcf/ai-science-training-series)** · Jupyter Notebook · ★243 · 2021–2026 · ~7 commits by keceli · contributor
   ALCF AI-for-science training series materials; contributions to lecture/tutorial content.
   *Keywords:* AI training, tutorials, ALCF
+- **[keceli/ALCF-Dashboard](https://github.com/keceli/ALCF-Dashboard)** · Python · ★0 · 2026–2026
+  Static GitHub Pages dashboard of a user's jobs, allocations, and storage quotas on ALCF's Aurora, Polaris, Sophia, and Crux, fed by a small collector that uses the ALCF IRI API or SSH.
+  *Keywords:* ALCF, dashboard, IRI API, allocations, GitHub Pages
+
 
 ## 8. Education, workforce development, and AI for energy justice
 
@@ -202,6 +234,16 @@ Scalable linear algebra and software architecture for exascale quantum chemistry
 - **[keceli/binary-bracelet](https://github.com/keceli/binary-bracelet)** · HTML · ★0 · 2026–2026
   Web app that lets students design a bracelet encoding text in binary — an outreach activity.
   *Keywords:* outreach, binary, web app
+- **[Autonomous-Scientific-Agents/QuMol](https://github.com/Autonomous-Scientific-Agents/QuMol)** · Python · ★0 · 2026–2026 · ~60 commits by keceli
+  QuMol (https://qumol.xyz), a browser game for phones and desktops in which players build molecules atom by atom; each submission is optimized with a machine-learning potential and checked for stability, the biggest rewards go to small, stable molecules not yet in PubChem, and every submission grows an open molecular dataset. Includes a beginner lesson on atoms and bonds.
+  *Keywords:* game, outreach, chemistry education, molecule building, citizen science
+- **[Autonomous-Scientific-Agents/AgenticCodingTutorial](https://github.com/Autonomous-Scientific-Agents/AgenticCodingTutorial)** · Shell · ★6 · 2026–2026 · ~53 commits by keceli
+  Materials and website for 'Agentic Coding: Basics and Best Practices for Scientific Teams', a hands-on Genesis Mission Platform session covering getting started, best practices, a cheat sheet for Claude Code, Codex CLI, OpenCode, Cursor, and Kilo Code, model and budget choices, and a lab.
+  *Keywords:* agentic coding, coding agents, tutorial, Genesis Mission, training
+- **[Autonomous-Scientific-Agents/test-pgmol](https://github.com/Autonomous-Scientific-Agents/test-pgmol)** · Python · ★0 · 2026–2026 · ~16 commits by keceli
+  Starter problem and benchmark for comparing coding-agent harnesses and models on writing a molecular point-group finder, with a 36-molecule validation set and a live 3D explorer of failure cases; part of the Agentic Coding Tutorial.
+  *Keywords:* coding agents, benchmark, point groups, agentic coding tutorial
+
 
 ## 9. Neuroscience / image segmentation (side project)
 
@@ -211,7 +253,7 @@ Scalable linear algebra and software architecture for exascale quantum chemistry
 
 ## 10. Personal utilities and website
 
-- **[keceli/keceli.github.io](https://github.com/keceli/keceli.github.io)** · HTML · ★0 · 2018–2025
+- **[keceli/keceli.github.io](https://github.com/keceli/keceli.github.io)** · HTML · ★0 · 2018–2026
   Personal website (keceli.github.io); `kecelinet` holds an earlier Hugo Academic version.
   *Keywords:* personal website, GitHub Pages
 - **[keceli/research_notes](https://github.com/keceli/research_notes)** · Jupyter Notebook · ★0 · 2024–2024
@@ -226,8 +268,11 @@ Scalable linear algebra and software architecture for exascale quantum chemistry
 - **[keceli/heritage_fest_dinner](https://github.com/keceli/heritage_fest_dinner)** · Python · ★1 · 2025–2026
   Generates PDF dish cards and a menu for a heritage-festival dinner from a CSV.
   *Keywords:* reportlab, PDF generation
+- **[keceli/BeatScope](https://github.com/keceli/BeatScope)** · HTML · ★0 · 2026–2026
+  In-browser sound visualizer that estimates tempo and sound level from the microphone, with all audio kept on the device.
+  *Keywords:* Web Audio, tempo detection, sound level meter
 
-Not catalogued (test/scratch repositories): `delete`, `test_actions`, `test_markdown_proofread`, `test_subrepo_mainrepo`, `test_subrepo_otherrepo`, `README`, `zipper`. Also omitted: 61 forks under `keceli` (notable ones show where the work plugs in: ChemGraph, mace, fairchem, ase, mechdriver, MESS, x2z, nwchem, psi4, tiledarray, madness, libint, balsam, torchani, allegro, gpu4pyscf, PubChemPy, argo-proxy, pbs-tui).
+Not catalogued (test/scratch repositories): `delete`, `test_actions`, `test_markdown_proofread`, `test_subrepo_mainrepo`, `test_subrepo_otherrepo`, `README`, `zipper`, `pgmol-inkling`, `pgmol-argon-oc`; manuscript repositories (`paper-hashmol3d`, `M4OCSR`) and `Murat_Keceli_CV`. Also omitted: 61 forks under `keceli` (notable ones show where the work plugs in: ChemGraph, mace, fairchem, ase, mechdriver, MESS, x2z, nwchem, psi4, tiledarray, madness, libint, balsam, torchani, allegro, gpu4pyscf, PubChemPy, argo-proxy, pbs-tui).
 
 ---
 
@@ -264,10 +309,10 @@ Owners with 1–2 stray commits that are downstream forks of PETSc/SLEPc/NWChem 
 
 | Website project | Papers (see `papers.md`) | Code |
 |---|---|---|
-| Agentic AI for science | ChemGraph, ChemGraph-XANES, multi-agent screening, EnsembleLauncher, LLM hackathon | ChemGraph, chemgraph-leaderboard, PubChemAgent, Paper2Code, IodineAgent/NickelAgent, petscagent-bench |
-| Molecular data infrastructure | HashMol3D paper (in prep.) | IQC, IQC-Dashboard, HashMol3D |
+| Agentic AI for science | ChemGraph, ChemGraph-XANES, multi-agent screening, EnsembleLauncher, LLM hackathon | ChemGraph, chemgraph-leaderboard, ChemGraphSafe, chemgraph-env, PubChemAgent, Paper2Code, IodineAgent/NickelAgent, MLIP-Weight-Programming, petscagent-bench |
+| Molecular data infrastructure | HashMol3D paper (in prep.) | IQC, IQC-Dashboard, HashMol3D, Chemical-Space-Explorer, claude-pgmol, Chemical-Name-Extractor |
 | Automated thermochemistry & kinetics | butane thermochemistry 2019, AutoMech 2021, alkane oxidation 2023 (×2), combustion species 2009 | QTC, MESS, mechdriver |
 | ML potentials for 2D materials | GAP 2D 2023, graphene expansion 2021, MoS2/MoSe2 2025, MXene 2018 | 2DM-GAP |
 | Eigensolvers & exascale software | SIPs 2016, SIESTA-SIPs 2018, ELSI 2020, VALENCE 2019, NWChemEx review 2021, PluginPlay 2023 | petSCF, SLEPc-SIPs, siesta-sips, inertia, NWChemEx/*, VALENCE |
-| AI assistants for HPC | PETSc AI assistants 2025, PETSc agent workflows 2026, AskHPC 2025, EAIRA 2025 | user-guides, HPCBot, drdoc, ArgoAgent, ArgoTools |
-| Education & energy justice | Intro to HPC Bootcamp 2024 | IntroductionToHPCBootcamp, AI4EnergyJustice/Tutorials, AI-Justice, AI-tools-for-science |
+| AI assistants for HPC | PETSc AI assistants 2025, PETSc agent workflows 2026, PETScAgent-Bench 2026, AskHPC 2025, AskALCF 2026, EAIRA 2025 | user-guides, HPCBot, drdoc, ArgoAgent, ArgoTools, Trivium, ALCF-Dashboard |
+| Education & energy justice | Intro to HPC Bootcamp 2024, FireAID Alaska AI talent 2026 | IntroductionToHPCBootcamp, AgenticCodingTutorial, test-pgmol, QuMol, AI4EnergyJustice/Tutorials, AI-Justice, AI-tools-for-science |

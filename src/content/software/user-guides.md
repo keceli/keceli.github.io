@@ -4,7 +4,7 @@ fullName: "argonne-lcf/user-guides"
 summary: "ALCF systems user documentation (Aurora, Polaris, AI testbeds); one of the most heavily edited repositories in this history and the knowledge base behind AskHPC/HPCBot."
 repo: "https://github.com/argonne-lcf/user-guides"
 language: "HTML"
-stars: 31
+stars: 32
 years: "2021–2026"
 commits: 258
 role: "major contributor"

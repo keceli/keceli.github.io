@@ -4,7 +4,7 @@ fullName: "m-a-d-n-e-s-s/madness"
 summary: "Multiresolution Adaptive Numerical Environment for Scientific Simulation; contributions to build/CI and integration work."
 repo: "https://github.com/m-a-d-n-e-s-s/madness"
 language: "C++"
-stars: 220
+stars: 223
 years: "2014–2026"
 commits: 30
 role: "contributor"

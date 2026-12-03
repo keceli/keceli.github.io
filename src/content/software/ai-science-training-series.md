@@ -4,8 +4,8 @@ fullName: "argonne-lcf/ai-science-training-series"
 summary: "ALCF AI-for-science training series materials; contributions to lecture/tutorial content."
 repo: "https://github.com/argonne-lcf/ai-science-training-series"
 language: "Jupyter Notebook"
-stars: 239
-years: "2021–2025"
+stars: 243
+years: "2021–2026"
 commits: 7
 role: "contributor"
 theme: "HPC usability: Jupyter, containers, workflows"

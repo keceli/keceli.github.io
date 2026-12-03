@@ -1,5 +1,5 @@
 ---
-title: "LLM as a judge"
+title: "AI-Justice"
 fullName: "keceli/AI-Justice"
 summary: "LLM-based automated scoring of renewable-energy laws against the Initiative for Energy Justice scorecard, run on HPC."
 repo: "https://github.com/keceli/AI-Justice"

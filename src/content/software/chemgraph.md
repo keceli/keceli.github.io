@@ -4,7 +4,7 @@ fullName: "argonne-lcf/ChemGraph"
 summary: "Agentic framework connecting natural-language requests to molecular construction, simulation (ASE, MACE, RDKit, and external QC codes), analysis, and reporting through LangGraph tools, a CLI, a Streamlit UI, and an MCP server; the software behind the Communications Chemistry 2026 paper and the ChemGraph-XANES and multi-agent screening extensions."
 repo: "https://github.com/argonne-lcf/ChemGraph"
 language: "Python"
-stars: 156
+stars: 175
 years: "2024–2026"
 commits: 283
 role: "project lead/maintainer"

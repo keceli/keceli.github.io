@@ -67,6 +67,7 @@ export const press = [
 ];
 
 export const activities = [
+  { years: '2026', title: 'QuMol: a molecule-building game', text: 'Developer of QuMol, a free browser game for phones and desktops in which players build molecules atom by atom. Each submission is optimized and checked for stability, the biggest rewards go to small, stable molecules not yet in PubChem, and a beginner lesson introduces atoms and chemical bonds.', url: 'https://qumol.xyz/' },
   { years: '2025 – 2028', title: 'FireAID undergraduate research training program', text: 'Argonne lead PI of a DOE/ASCR program in which undergraduates from Alaska and partner institutions develop AI and deep-learning technologies for fighting wildland fire.', url: undefined },
   { years: '2023, 2025', title: 'DOE Intro to HPC Bootcamp', text: 'Mentor and project lead of a one-week program that introduces undergraduates from new and underrepresented communities to high-performance computing through energy-justice projects. In 2025 my project had students use large language models to generate and critically evaluate HPC teaching material.', url: 'https://intro-hpc-bootcamp.alcf.anl.gov/' },
   { years: '2023 – 2025', title: 'ALCF Workshops Organization Committee', text: 'Organizational decisions, participant selection, and speaker coordination for ALCF user workshops, including the first in-person workshop after the pandemic.', url: 'https://www.alcf.anl.gov/events' },

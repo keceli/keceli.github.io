@@ -4,7 +4,7 @@ fullName: "petsc/petscagent-bench"
 summary: "Agentified evaluation framework, built on A2A and MCP, for benchmarking code-generation agents that write PETSc programs."
 repo: "https://github.com/petsc/petscagent-bench"
 language: "Python"
-stars: 6
+stars: 8
 years: "2025–2026"
 commits: 4
 role: "contributor"

@@ -4,7 +4,7 @@ fullName: "globus-labs/mof-generation-at-scale"
 summary: "HPC workflow that couples generative AI with simulation to design new metal–organic frameworks at scale."
 repo: "https://github.com/globus-labs/mof-generation-at-scale"
 language: "Python"
-stars: 30
+stars: 29
 years: "2023–2026"
 commits: 2
 role: "contributor"

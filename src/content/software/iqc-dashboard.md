@@ -4,7 +4,7 @@ fullName: "Autonomous-Scientific-Agents/IQC-Dashboard"
 summary: "Streamlit + DuckDB dashboard (live at iqc-dashboard.streamlit.app) for browsing, filtering, and 3D-visualizing large IQC result sets molecule by molecule."
 repo: "https://github.com/Autonomous-Scientific-Agents/IQC-Dashboard"
 language: "Jupyter Notebook"
-stars: 1
+stars: 2
 years: "2025–2026"
 commits: 67
 theme: "Interactive Quantum Chemistry (IQC) and molecular data infrastructure"
