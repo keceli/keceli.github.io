@@ -4,6 +4,7 @@ export const siteMeta = {
   title: 'Computational Scientist',
   division: 'Computational Science Division',
   affiliation: 'Argonne National Laboratory',
+  jointAppointment: { unit: 'George Crabtree Institute for Discovery', institution: 'University of Illinois Chicago' },
   email: 'keceli@anl.gov',
   location: 'Lemont, Illinois, USA',
   tagline: 'AI + HPC + Quantum Chemistry = Accelerated Scientific Discovery',

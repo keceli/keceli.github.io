@@ -24,6 +24,7 @@ const jsonLd = {
   alternateName: siteMeta.asciiName,
   jobTitle: siteMeta.title,
   worksFor: { '@type': 'Organization', name: siteMeta.affiliation },
+  affiliation: [{ '@type': 'Organization', name: siteMeta.affiliation }, { '@type': 'Organization', name: `${siteMeta.jointAppointment.unit}, ${siteMeta.jointAppointment.institution}` }],
   email: `mailto:${siteMeta.email}`,
   url: siteMeta.links.github.replace('github.com/keceli', 'keceli.github.io'),
   image: new URL(siteMeta.portrait, Astro.site),
