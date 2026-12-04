@@ -8,6 +8,7 @@ export const education = [
 ];
 
 export const appointments = [
+  { title: 'Joint Appointment', place: 'George Crabtree Institute for Discovery, University of Illinois Chicago', period: '2024 – present' },
   { title: 'Computational Scientist', place: 'Computational Science Division, Argonne National Laboratory', period: '2018 – present' },
   { title: 'Postdoctoral Appointee', place: 'Argonne National Laboratory', period: '2014 – 2018' },
   { title: 'Postdoctoral Associate', place: 'Massachusetts Institute of Technology', period: '2012 – 2014' },
