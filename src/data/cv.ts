@@ -15,7 +15,10 @@ export const appointments = [
 ];
 
 export const awards = [
-  { year: '2023, 2025', text: 'Impact Argonne Awards' },
+  { year: 'December 31, 2026', text: 'Impact Argonne Award, Enhancement of Argonne’s Reputation. Led Argonne’s largest hackathon, bringing together hundreds of researchers, industry partners, and national computing facilities to advance AI for science' },
+  { year: '2026', text: 'Impact Argonne Award, Innovation (team), for PETScAgent-Bench’s top-three finish in AgentBeats' },
+  { year: '2025', text: 'Impact Argonne Award, Extraordinary Impact (team), for the Vibe Coding Hackathon' },
+  { year: '2023', text: 'Impact Argonne Award, Discovery (team)' },
   { year: '2022', text: 'Physical Sciences and Engineering Excellence Award for Scientific Achievement, Argonne National Laboratory, for the collaborative development of the Auto-Mech software suite' },
   { year: '2021', text: 'Distinguished Paper Award, 38th International Symposium on Combustion, for "Automated theoretical chemical kinetics: Predicting the kinetics for the initial stages of pyrolysis"' },
   { year: '2011 – 2012', text: 'Graduate Student Fellowship, University of Illinois at Urbana-Champaign' },
