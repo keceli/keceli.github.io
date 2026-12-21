@@ -15,7 +15,7 @@ export const appointments = [
 ];
 
 export const awards = [
-  { year: 'December 31, 2026', text: 'Impact Argonne Award, Enhancement of Argonne’s Reputation. Led Argonne’s largest hackathon, bringing together hundreds of researchers, industry partners, and national computing facilities to advance AI for science' },
+  { year: '2026', text: 'Impact Argonne Award, Enhancement of Argonne’s Reputation (team). Led the agentic coding session at Argonne’s hackathon.' },
   { year: '2026', text: 'Impact Argonne Award, Innovation (team), for PETScAgent-Bench’s top-three finish in AgentBeats' },
   { year: '2025', text: 'Impact Argonne Award, Extraordinary Impact (team), for the Vibe Coding Hackathon' },
   { year: '2023', text: 'Impact Argonne Award, Discovery (team)' },
