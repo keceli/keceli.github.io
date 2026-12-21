@@ -19,6 +19,7 @@ export const awards = [
   { year: '2026', text: 'Impact Argonne Award, Innovation (team), for PETScAgent-Bench’s top-three finish in AgentBeats' },
   { year: '2025', text: 'Impact Argonne Award, Extraordinary Impact (team), for the Vibe Coding Hackathon' },
   { year: '2023', text: 'Impact Argonne Award, Discovery (team)' },
+  { year: '2020 – 2026', text: '15 Argonne Core Values Shout-Outs for Impact (13), Teamwork (1), and Safety (1)' },
   { year: '2022', text: 'Physical Sciences and Engineering Excellence Award for Scientific Achievement, Argonne National Laboratory, for the collaborative development of the Auto-Mech software suite' },
   { year: '2021', text: 'Distinguished Paper Award, 38th International Symposium on Combustion, for "Automated theoretical chemical kinetics: Predicting the kinetics for the initial stages of pyrolysis"' },
   { year: '2011 – 2012', text: 'Graduate Student Fellowship, University of Illinois at Urbana-Champaign' },
@@ -28,6 +29,7 @@ export const awards = [
 ];
 
 export const service = [
+  'Proposal reviewer, DOE Visiting Faculty Program, 2026',
   'ALCF Allocations Committee, 2024 – 2025',
   'ALCF Workshops Organization Committee, 2023 – 2025',
   'Co-organizer, AI for Chemistry and Materials Hands-on Series, 2023',
@@ -42,12 +44,13 @@ export const service = [
 ];
 
 export const mentoring = [
+  { year: '2025 – 2026', text: 'CELS staff poster sessions for students and 2026 Engage & Explore presentation and office hours for interns' },
   { year: '2025 – 2028', text: 'Argonne lead PI, FireAID undergraduate research training program (DOE/ASCR)' },
   { year: '2023, 2025', text: 'Mentor and project lead, DOE Intro to HPC Bootcamp' },
   { year: '2024 – 2025', text: 'Mentor, Student Inquiry and Research program, Illinois Mathematics and Science Academy' },
   { year: '2024, 2025', text: 'Introduce a Girl to Engineering Day, Argonne' },
   { year: '2023', text: 'Mentor for three students, Sustainable Research Pathways program' },
-  { year: '2023', text: '"Breakthroughs Enabled by Computing", Argonne Open House' },
+  { year: '2023, 2026', text: 'Argonne Open House and 2026 Family Preview Day' },
   { year: '2021, 2023', text: 'Webinars on interactive HPC with Jupyter (ALCF Developer Sessions)' },
   { year: '2019 – present', text: 'Hour of Code lessons at local elementary and middle schools' },
   { year: '2018 – present', text: 'Science-fair judge, Avery Coonley School' },
@@ -83,7 +86,7 @@ export const activities = [
   { years: '2024, 2025', title: 'Introduce a Girl to Engineering Day', text: 'Hands-on activities at Argonne\'s annual event for middle-school girls.', url: 'https://www.anl.gov/education/introduce-a-girl-to-engineering-day' },
   { years: '2023', title: 'AI for Chemistry and Materials Hands-on Series', text: 'Co-organizer of an ALCF hands-on series on machine-learning potentials and AI tools for chemistry and materials science.', url: undefined },
   { years: '2023', title: 'Sustainable Research Pathways', text: 'Mentored three students from underrepresented institutions during the summer; the program pairs faculty–student teams with national-laboratory scientists.', url: 'https://shinstitute.org/sustainable-research-pathways/' },
-  { years: '2023', title: 'Argonne Open House', text: '"Breakthroughs Enabled by Computing" activity for the public.', url: undefined },
+  { years: '2023, 2026', title: 'Argonne Open House', text: 'Supported the 2026 Open House and Family Preview Day and the 2023 “Breakthroughs Enabled by Computing” activity.', url: undefined },
   { years: '2021, 2023', title: 'ALCF Developer Sessions: Jupyter for HPC', text: 'Webinars on interactive high-performance computing with ALCF JupyterHub; featured in an ALCF interview covered by HPCwire.', url: 'https://www.alcf.anl.gov/events/interactive-high-performance-computing-alcf-jupyterhub' },
   { years: 'Ongoing', title: 'SULI and graduate internships', text: 'DOE Science Undergraduate Laboratory Internships and Argonne graduate programs place students in research groups; projects with me involve chemistry agents, LLM evaluation, or high-throughput quantum chemistry.', url: 'https://www.anl.gov/education/science-undergraduate-laboratory-internships' },
   { years: '2018 – present', title: 'Hour of Code', text: 'Annual coding and science lessons in local schools: Whittier School (2018), Lemont High School (2020), Heritage Grove Middle School (2021), St. Joseph\'s School (2022), Elizabeth Ide Elementary (2023), and continuing.', url: 'https://hourofcode.com/' },
