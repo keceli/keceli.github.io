@@ -1,6 +1,6 @@
 ---
 title: "ELSI — An open infrastructure for electronic structure solvers"
-authors: 
+authors:
   - "Victor Wen-zhe Yu"
   - "Carmen Campos"
   - "William Dawson"
@@ -30,10 +30,10 @@ pdf: "/papers/2020_yu_elsi.pdf"
 code: "https://github.com/ElectronicStructureLibrary/elsi-interface"
 project: "eigensolvers-exascale-software"
 topic: "Eigensolvers & scientific software"
-areas: 
+areas:
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "electronic structure"
   - "eigensolvers"
   - "ELSI"

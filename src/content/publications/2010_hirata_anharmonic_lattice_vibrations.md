@@ -1,6 +1,6 @@
 ---
 title: "First-principles theories for anharmonic lattice vibrations"
-authors: 
+authors:
   - "So Hirata"
   - "Murat Keçeli"
   - "Kiyoshi Yagi"
@@ -12,9 +12,9 @@ doi: "10.1063/1.3462237"
 pdf: "/papers/2010_hirata_anharmonic_lattice_vibrations.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
-areas: 
+areas:
   - "quantum"
-keywords: 
+keywords:
   - "anharmonic lattice vibrations"
   - "vibrational self-consistent field"
   - "vibrational coupled cluster"

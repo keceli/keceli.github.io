@@ -107,13 +107,17 @@ export const careerTimeline = [
 ];
 
 export const quickFacts = [
-  { value: '35+', label: 'peer-reviewed papers and preprints' },
+  { value: '50+', label: 'peer-reviewed papers and preprints' },
   { value: '60+', label: 'open-source repositories contributed to' },
   { value: '12', label: 'years at Argonne' },
   { value: '100k', label: 'atoms diagonalized with SIPs' },
 ];
 
 export const news = [
+  { date: '2026-12', text: 'I gave the seminar “Will Machines Conquer Chemistry?” at Argonne’s Center for Nanoscale Materials.', href: '/talks/' },
+  { date: '2026-11', text: 'Our study of thin-film composite membranes for hydrocarbon separations appeared online in the Journal of Membrane Science.', href: '/publications/2026_adepu_pif_boc_osn_membranes/' },
+  { date: '2026-11', text: 'Our AskALCF paper on AI support for HPC users appeared at the SC26 HUST workshop.', href: '/publications/2026_jiang_askalcf/' },
+  { date: '2026-10', text: 'RSC Advances published our ChemGraph-XANES study on simulating and curating X-ray absorption spectra.', href: '/publications/2026_grizzi_chemgraph_xanes/' },
   { date: '2026-09', text: 'HashMol3D, a deterministic 3D molecular identifier library, and its paper are nearing release.', href: 'https://github.com/Autonomous-Scientific-Agents/HashMol3D' },
   { date: '2026-07', text: 'EnsembleLauncher preprint: decentralized orchestration of simulation–AI ensembles on Aurora.', href: '/publications/2026_tummalapalli_ensemblelauncher/' },
   { date: '2026-05', text: 'Outcomes of the 2025 LLM Hackathon for Materials Science and Chemistry published on arXiv.', href: '/publications/2026_roy_llm_hackathon_materials_chemistry/' },

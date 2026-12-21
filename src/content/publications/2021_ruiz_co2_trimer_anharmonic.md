@@ -1,6 +1,6 @@
 ---
 title: "Exploring the anharmonic vibrational structure of carbon dioxide trimers"
-authors: 
+authors:
   - "Jesus Ruiz"
   - "Kyle Misa"
   - "Arabi Seshappan"
@@ -14,9 +14,9 @@ doi: "10.1063/5.0039793"
 pdf: "/papers/2021_ruiz_co2_trimer_anharmonic.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
-areas: 
+areas:
   - "quantum"
-keywords: 
+keywords:
   - "anharmonic vibrations"
   - "CO2 clusters"
   - "vibrational configuration interaction"

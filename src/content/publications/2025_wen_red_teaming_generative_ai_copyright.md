@@ -1,6 +1,6 @@
 ---
 title: "Red Teaming for Generative AI, Report on a Copyright-Focused Exercise Completed in an Academic Medical Center"
-authors: 
+authors:
   - "James Wen"
   - "Sahil Nalawade"
   - "Zhiwei Liang"
@@ -42,16 +42,17 @@ authors:
   - "Francis J. Vitiello"
   - "Leo Anthony G. Celi"
   - "Renato Umeton"
-venue: "2025"
+venue: "arXiv:2506.22523 (2025)"
 year: 2025
 date: 2025-01-01
 type: report
+arxiv: "2506.22523"
 pdf: "/papers/2025_wen_red_teaming_generative_ai_copyright.pdf"
 project: "ai-assistants-hpc"
 topic: "AI assistants & evaluation"
-areas: 
+areas:
   - "ai"
-keywords: 
+keywords:
   - "red teaming"
   - "generative AI"
   - "copyright compliance"

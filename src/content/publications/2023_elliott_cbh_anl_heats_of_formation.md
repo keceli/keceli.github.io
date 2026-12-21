@@ -1,6 +1,6 @@
 ---
 title: "High-Accuracy Heats of Formation for Alkane Oxidation: From Small to Large via the Automated CBH-ANL Method"
-authors: 
+authors:
   - "Sarah N. Elliott"
   - "Murat Keçeli"
   - "Manik K. Ghosh"
@@ -15,10 +15,10 @@ doi: "10.1021/acs.jpca.2c07248"
 pdf: "/papers/2023_elliott_cbh_anl_heats_of_formation.pdf"
 project: "automated-thermochemistry"
 topic: "Thermochemistry & kinetics"
-areas: 
+areas:
   - "quantum"
   - "hpc"
-keywords: 
+keywords:
   - "thermochemistry"
   - "heats of formation"
   - "CBH-ANL"

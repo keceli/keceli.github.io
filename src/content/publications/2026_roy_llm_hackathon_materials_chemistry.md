@@ -1,6 +1,6 @@
 ---
-title: "From Knowledge to Action: Outcomes of the 2025 Large Language Models (LLM) Hackathon for Applications in Materials Science and Chemistry"
-authors: 
+title: "From Knowledge to Action: Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry"
+authors:
   - "2025 LLM Hackathon for Applications in Materials Science and Chemistry Participants"
 venue: "arXiv:2605.03205 (2026)"
 year: 2026
@@ -10,10 +10,10 @@ arxiv: "2605.03205"
 pdf: "/papers/2026_roy_llm_hackathon_materials_chemistry.pdf"
 project: "chemgraph-agents"
 topic: "AI agents & workflows"
-areas: 
+areas:
   - "ai"
   - "quantum"
-keywords: 
+keywords:
   - "large language models"
   - "hackathon"
   - "materials science"

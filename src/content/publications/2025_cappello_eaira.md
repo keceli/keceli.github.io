@@ -1,13 +1,13 @@
 ---
-title: "EAIRA: Establishing a Methodology for Evaluating AI Models as Scientific Research Assistants"
-authors: 
+title: "EAIRA: Establishing a methodology for evaluating LLMs as scientific research assistants"
+authors:
   - "Franck Cappello"
   - "Sandeep Madireddy"
   - "Robert Underwood"
   - "Neil Getty"
   - "Nicholas Lee-Ping Chia"
   - "Nesar Ramachandra"
-  - "Josh Nguyen"
+  - "Tuan Dung Nguyen"
   - "Murat Keçeli"
   - "Tanwi Mallick"
   - "Zilinghan Li"
@@ -28,16 +28,16 @@ authors:
   - "Ian Foster"
   - "Rick Stevens"
 venue: "International Journal of High Performance Computing Applications (2026)"
-year: 2025
-date: 2025-01-01
+year: 2026
+date: 2026-01-01
 type: journal
 doi: "10.1177/10943420261467786"
 pdf: "/papers/2025_cappello_eaira.pdf"
 project: "ai-assistants-hpc"
 topic: "AI assistants & evaluation"
-areas: 
+areas:
   - "ai"
-keywords: 
+keywords:
   - "AI evaluation"
   - "large language models"
   - "scientific research assistants"

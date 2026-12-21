@@ -1,6 +1,6 @@
 ---
 title: "An Agentic Evaluation Framework for AI-Generated Scientific Code in PETSc"
-authors: 
+authors:
   - "Hong Zhang"
   - "Barry Smith"
   - "Satish Balay"
@@ -16,10 +16,10 @@ arxiv: "2603.15976"
 code: "https://github.com/petsc/petscagent-bench"
 project: "ai-assistants-hpc"
 topic: "AI assistants & evaluation"
-areas: 
+areas:
   - "ai"
   - "hpc"
-keywords: 
+keywords:
   - "PETSc"
   - "code generation"
   - "LLM agents"

@@ -1,6 +1,6 @@
 ---
 title: "ChemGraph as an agentic framework for computational chemistry workflows"
-authors: 
+authors:
   - "Thang D. Pham"
   - "Aditya Tanikanti"
   - "Murat Keçeli"
@@ -14,11 +14,11 @@ pdf: "/papers/2026_pham_chemgraph.pdf"
 code: "https://github.com/argonne-lcf/ChemGraph"
 project: "chemgraph-agents"
 topic: "AI agents & workflows"
-areas: 
+areas:
   - "ai"
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "agentic AI"
   - "large language models"
   - "computational chemistry workflows"

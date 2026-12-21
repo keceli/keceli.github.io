@@ -1,6 +1,6 @@
 ---
 title: "Systematically derived thermodynamic properties for alkane oxidation"
-authors: 
+authors:
   - "Sarah N. Elliott"
   - "Kevin B. Moore III"
   - "Andreas V. Copan"
@@ -19,10 +19,10 @@ altmetric: "https://www.altmetric.com/details/142315039"
 pdf: "/papers/2023_elliott_alkane_oxidation_thermodynamics.pdf"
 project: "automated-thermochemistry"
 topic: "Thermochemistry & kinetics"
-areas: 
+areas:
   - "quantum"
   - "hpc"
-keywords: 
+keywords:
   - "thermochemistry"
   - "combustion mechanisms"
   - "alkane oxidation"

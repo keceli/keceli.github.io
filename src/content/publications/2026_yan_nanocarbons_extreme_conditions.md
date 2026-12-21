@@ -1,6 +1,6 @@
 ---
 title: "From atomistic models to machine learning: Predictive design of nanocarbons under extreme conditions"
-authors: 
+authors:
   - "Xiaoli Yan"
   - "Millicent A. Firestone"
   - "Murat Keçeli"
@@ -16,11 +16,11 @@ altmetric: "https://www.altmetric.com/details/191382152"
 pdf: "/papers/2026_yan_nanocarbons_extreme_conditions.pdf"
 project: "ml-potentials-2d-materials"
 topic: "ML potentials & 2D materials"
-areas: 
+areas:
   - "ai"
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "nanodiamond"
   - "nanocarbons"
   - "carbon nano-onions"

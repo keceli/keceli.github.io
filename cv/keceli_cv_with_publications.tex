@@ -14,7 +14,7 @@
 \usepackage{fancyhdr}
 \usepackage{multicol}
 \usepackage{bibentry}
-\usepackage{natbib} 
+\usepackage[numbers]{natbib}
 %\fancypagestyle{plain}{%
 %\fancyhf %clear all headers and footers fields
 %\fancyhead[R]{\thepage} %prints the page number on the right side of the header
@@ -45,7 +45,7 @@ urlcolor=black
 %Custom commands
 \newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
 \newcommand{\subresitem}[2]{\item #2 \vspace{-2pt}}
-\newcommand{\resheading}[1]{{\large \colorbox{mygrey}{\begin{minipage}{\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\resheading}[1]{{\large \colorbox{mygrey}{\begin{minipage}{\dimexpr\textwidth-2\fboxsep\relax}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
 \newcommand{\ressubheading}[4]{
 \begin{tabular*}{7.0in}{l@{\extracolsep{\fill}}r}
         \textbf{#1} & #2 \\
@@ -73,9 +73,9 @@ urlcolor=black
 
 % ^.
 \begin{document}
-\center{\textbf{\large Murat Ke\c{c}eli}\\February 2024}
-\begin{tabular*}{7.5in}{l@{\extracolsep{\fill}}r}
-Argonne National Laboratory & \url{http://keceli.github.io} \\
+\center{\textbf{\large Murat Ke\c{c}eli}\\December 2026}
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+Argonne National Laboratory & \url{https://keceli.github.io} \\
 Computational Science Division & \url{keceli@anl.gov} \\
 9700 S. Cass Avenue
 Lemont, IL 60439  &   +1 630 252 5695 \\
@@ -121,11 +121,10 @@ Lemont, IL 60439  &   +1 630 252 5695 \\
 \resheading{Professional Experience}
 \begin{itemize}
 \item
-    \ressubheading{Argonne National Laboratory }{Lemont, IL}{ Computational Scientist II} {2018 - Present}
-%        \begin{itemize}
-%       \resitem {Supervisor: Dr. \href{https://www.alcf.anl.gov/staff-directory/graham-fletcher}{Graham Fletcher (Computational Science Division)}}
-% %      \resitem {Supervisor: Dr. \href{https://www.alcf.anl.gov/staff-directory/venkatram-vishwanath}{Venkatram Vishwanath (Argonne Leadership Computing Facility)}}
-%     \end{itemize}
+    \ressubheading{Argonne National Laboratory}{Lemont, IL}{Computational Scientist, Computational Science Division}{2018 -- Present}
+\item
+    \ressubheading{University of Illinois Chicago}{Chicago, IL}{Joint Appointment, George Crabtree Institute for Discovery}{2024 -- Present}
+
 \item
     \ressubheading{Argonne National Laboratory }{Lemont, IL}{Postdoctoral Appointee} {2014 - 2018}
     \begin{itemize}
@@ -158,6 +157,7 @@ Lemont, IL 60439  &   +1 630 252 5695 \\
 %\input{skills.tex}	
 \input{teaching.tex}	
 \input{conferences.tex}
+\input{software.tex}
 %\input{references.tex}
 
 \end{document}

@@ -1,6 +1,6 @@
 ---
 title: "Multi-Agent Orchestration for High-Throughput Materials Screening on a Leadership-Class System"
-authors: 
+authors:
   - "Thang Duc Pham"
   - "Harikrishna Tummalapalli"
   - "Fakhrul Hasan Bhuiyan"
@@ -17,11 +17,11 @@ arxiv: "2604.07681"
 pdf: "/papers/2026_pham_multiagent_materials_screening.pdf"
 project: "chemgraph-agents"
 topic: "AI agents & workflows"
-areas: 
+areas:
   - "ai"
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "multi-agent systems"
   - "LLM agents"
   - "high-throughput screening"

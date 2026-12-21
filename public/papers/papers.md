@@ -1,12 +1,20 @@
 # Publications catalog
 
-Machine-readable catalog of the PDFs in `public/papers/`. File naming convention: `year_firstauthorlastname_shorttitle.pdf` (lowercase, ASCII, underscores). One entry per PDF; each entry has a one-sentence summary and keywords intended to drive project/topic pages on the research-hub website. Suggested project groupings are at the end.
+Machine-readable catalog of publications with optional PDFs in `public/papers/`. File naming convention: `year_firstauthorlastname_shorttitle.pdf` (lowercase, ASCII, underscores). One entry per work; each entry has a one-sentence summary and keywords intended to drive project/topic pages on the research-hub website. Suggested project groupings are at the end.
 
-Entries are ordered newest → oldest. Summaries were written from the title and abstract of each PDF.
+Entries are ordered newest → oldest. Entries without a local PDF use the publication identifier alone.
 
 ---
 
 ## 2026
+
+### `2025_cappello_eaira.pdf`
+- **Title:** EAIRA: Establishing a methodology for evaluating LLMs as scientific research assistants
+- **Year:** 2026
+- **Authors:** Franck Cappello, Sandeep Madireddy, Robert Underwood, Neil Getty, Nicholas Lee-Ping Chia, Nesar Ramachandra, Tuan Dung Nguyen, Murat Keçeli, Tanwi Mallick, Zilinghan Li, Marieme Ngom, Chenhui Zhang, Angel Yanguas-Gil, Evan Antoniuk, Bhavya Kailkhura, Minyang Tian, Yufeng Du, Yuan-Sen Ting, Azton Wells, Bogdan Nicolae, Avinash Maurya, M. Mustafa Rafique, Eliu Huerta, Bo Li, Ian Foster, Rick Stevens
+- **Venue:** International Journal of High Performance Computing Applications (2026), doi:10.1177/10943420261467786
+- **Summary:** EAIRA is an Argonne methodology for evaluating LLMs as scientific research assistants through four evaluation classes—multiple-choice recall, open-response reasoning, lab-style experiments, and field-style interactive studies.
+- **Keywords:** AI evaluation, large language models, scientific research assistants, benchmarks, methodology, AI for science
 
 ### `2026_adepu_pif_boc_osn_membranes.pdf`
 - **Title:** Microporous N-Boc-functionalized poly(isatin fluorene) thin-film composite membranes for hydrocarbon separations
@@ -83,7 +91,7 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 - **Keywords:** PETSc, LLM agents, retrieval-augmented generation, scientific software usability, numerical solvers, AI for HPC
 
 ### `2026_roy_llm_hackathon_materials_chemistry.pdf`
-- **Title:** From Knowledge to Action: Outcomes of the 2025 Large Language Models (LLM) Hackathon for Applications in Materials Science and Chemistry
+- **Title:** From Knowledge to Action: Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry
 - **Authors:** 2025 LLM Hackathon for Applications in Materials Science and Chemistry Participants (including Murat Keçeli; full contributor list in the appendix)
 - **Venue:** arXiv:2605.03205 (2026)
 - **Summary:** Community report cataloguing and categorizing the projects of the 2025 LLM Hackathon for Materials Science and Chemistry into knowledge-synthesis and action/execution applications, and outlining directions toward autonomous, self-driving research workflows.
@@ -98,13 +106,6 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 - **Summary:** Resolves order-of-magnitude discrepancies in the reported lattice thermal conductivity of MoS2 and MoSe2 by systematically mapping experimental and computational results and applying machine-learning potentials to high-order anharmonic lattice dynamics.
 - **Keywords:** thermal conductivity, transition metal dichalcogenides, MoS2, MoSe2, anharmonic lattice dynamics, machine-learning potentials, phonons, 2D materials
 
-### `2025_cappello_eaira.pdf`
-- **Title:** EAIRA: Establishing a Methodology for Evaluating AI Models as Scientific Research Assistants
-- **Authors:** Franck Cappello, Sandeep Madireddy, Robert Underwood, Neil Getty, Nicholas Lee-Ping Chia, Nesar Ramachandra, Josh Nguyen, Murat Keçeli, Tanwi Mallick, Zilinghan Li, Marieme Ngom, Chenhui Zhang, Angel Yanguas-Gil, Evan Antoniuk, Bhavya Kailkhura, Minyang Tian, Yufeng Du, Yuan-Sen Ting, Azton Wells, Bogdan Nicolae, Avinash Maurya, M. Mustafa Rafique, Eliu Huerta, Bo Li, Ian Foster, Rick Stevens
-- **Venue:** International Journal of High Performance Computing Applications (2026), doi:10.1177/10943420261467786
-- **Summary:** EAIRA is an Argonne methodology for evaluating LLMs as scientific research assistants through four evaluation classes—multiple-choice recall, open-response reasoning, lab-style experiments, and field-style interactive studies.
-- **Keywords:** AI evaluation, large language models, scientific research assistants, benchmarks, methodology, AI for science
-
 ### `2025_smith_petsc_ai_assistants.pdf`
 - **Title:** AI Assistants to Enhance and Exploit the PETSc Knowledge Base
 - **Authors:** Barry Smith, Junchao Zhang, Hong Zhang, Lois Curfman McInnes, Murat Keçeli, Archit Vasan, Satish Balay, Toby Isaac, Le Chen, Venkatram Vishwanath
@@ -114,7 +115,7 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 
 ### `2025_bondapalli_askhpc.pdf`
 - **Title:** AskHPC: A ChatBot for High Performance Computing User Support
-- **Authors:** Akhilesh Bondapalli, Huihuo Zheng, Oluwaseun T. Ajayi, Murat Keçeli, Haritha Siddabathuni Som, Taylor Childers
+- **Authors:** Akhilesh Bondapalli, Huihuo Zheng, Oluwaseun T. Ajayi, Murat Keçeli, Haritha Siddabathuni Som, Taylor Childers, Lisa Childers, Yasaman Ghadar, Michael Papka, Venkatram Vishwanath, Rong Ge
 - **Venue:** SC Workshops '25 (2025), doi:10.1145/3731599.3767433
 - **Summary:** AskHPC is a RAG-based LLM chatbot over curated HPC user guides, scheduler manuals, and programming documentation that uses modality-aware retrieval to answer user-support questions for heterogeneous exascale systems.
 - **Keywords:** HPC user support, chatbot, retrieval-augmented generation, large language models, documentation, ALCF
@@ -130,7 +131,7 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 ### `2025_wen_red_teaming_generative_ai_copyright.pdf`
 - **Title:** Red Teaming for Generative AI, Report on a Copyright-Focused Exercise Completed in an Academic Medical Center
 - **Authors:** James Wen, Sahil Nalawade, Zhiwei Liang, Catherine Bielick, Marisa Ferrara Boston, Alexander Chowdhury, Adele Collin, Luigi De Angelis, Jacob Ellen, Heather Frase, Rodrigo R. Gameiro, Juan Manuel Gutierrez, Pooja Kadam, Murat Keçeli, Srikanth Krishnamurthy, Anne Kwok, Yanan Lance Lu, Heather Mattie, Liam G. McCoy, Katherine Miller, Allison C. Morgan, Marlene Louisa Moerig, Trang Nguyen, Alexander Owen-Post, Alex D. Ruiz, Sreekar Reddy Puchala, Soujanya Samineni, Takeshi Tohyama, Varun Ullanat, Carmine Valenza, Camilo Velez, Pengcheng Wang, Anna Wuest, Yuxiang Zhou, Yingde Zhu, Jason M. Johnson, Naomi Lenane, Jennifer Willcox, Francis J. Vitiello, Leo Anthony G. Celi, Renato Umeton
-- **Venue:** 2025
+- **Venue:** arXiv:2506.22523 (2025)
 - **Summary:** Reports a copyright-focused red-teaming exercise of GPT4DFCI, an enterprise generative-AI tool at Dana-Farber Cancer Institute, assessing compliance risks under a shared-responsibility deployment model.
 - **Keywords:** red teaming, generative AI, copyright compliance, AI safety, academic medical center, responsible AI
 
@@ -183,6 +184,15 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 - **Summary:** PluginPlay is a modular software framework, developed within the NWChemEx project, that lets exascale scientific applications be composed from interchangeable plugin modules with a common interface.
 - **Keywords:** scientific software engineering, modular frameworks, exascale, NWChemEx, plugins, software sustainability
 
+## 2022
+
+### `2022_fletcher_valence_correlation`
+- **Title:** Prediction of correlation energies using variational subspace valence bond
+- **Authors:** Graham D. Fletcher, Colleen Bertoni, Murat Keçeli, Michael J. D’Mello
+- **Venue:** The Journal of Chemical Physics 157, 124104 (2022), doi:10.1063/5.0098146
+- **Summary:** Examines how the variational subspace valence bond method predicts electron correlation energies.
+- **Keywords:** electron correlation, valence bond, VALENCE
+
 ## 2021
 
 ### `2021_kowalski_nwchem_to_nwchemex.pdf`
@@ -216,6 +226,13 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 
 ## 2020
 
+### `2020_vescovi_electron_microscopy`
+- **Title:** Toward an Automated HPC Pipeline for Processing Large Scale Electron Microscopy Data
+- **Authors:** Rafael Vescovi, Hanyu Li, Jeffery Kinnison, Murat Keçeli, Misha Salim, Narayanan Kasthuri, Thomas D. Uram, Nicola Ferrier
+- **Venue:** IEEE/ACM XLOOP, 16–22 (2020), doi:10.1109/xloop51963.2020.00008
+- **Summary:** Describes a workflow for automating the processing of large electron microscopy datasets on supercomputers.
+- **Keywords:** electron microscopy, HPC, automation
+
 ### `2020_yu_elsi.pdf`
 - **Title:** ELSI — An open infrastructure for electronic structure solvers
 - **Authors:** Victor Wen-zhe Yu, Carmen Campos, William Dawson, Alberto García, Ville Havu, Ben Hourahine, William P. Huhn, Mathias Jacquelin, Weile Jia, Murat Keçeli, Raul Laasner, Yingzhou Li, Lin Lin, Jianfeng Lu, Jonathan Moussa, Jose E. Roman, Álvaro Vázquez-Mayagoitia, Chao Yang, Volker Blum
@@ -225,6 +242,13 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 - **Keywords:** electronic structure, eigensolvers, ELSI, Kohn-Sham, SLEPc, density matrix solvers, HPC software infrastructure
 
 ## 2019
+
+### `2019_dong_flood_filling`
+- **Title:** Scaling Distributed Training of Flood-Filling Networks on HPC Infrastructure for Brain Mapping
+- **Authors:** Wushi Dong, Murat Keçeli, Rafael Vescovi, Hanyu Li, Corey Adams, Elise Jennings, Samuel Flender, Thomas Uram, Venkatram Vishwanath, Nicola Ferrier, Narayanan Kasthuri, Peter Littlewood
+- **Venue:** IEEE/ACM Workshop on Deep Learning on Supercomputers, 52–61 (2019), doi:10.1109/dls49591.2019.00012
+- **Summary:** Studies how distributed training of flood-filling networks scales for brain mapping.
+- **Keywords:** connectomics, distributed training, neural networks
 
 ### `2019_keceli_butane_thermochemistry.pdf`
 - **Title:** Automated Computational Thermochemistry for Butane Oxidation: A Prelude to Predictive Automated Combustion Kinetics
@@ -265,7 +289,23 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 - **Summary:** Computes Seebeck coefficients and lattice thermal conductivities of oxygen-terminated M2CO2 MXene monolayers from first principles to show how transition-metal choice and surface functionalization tune thermoelectric performance.
 - **Keywords:** MXenes, thermoelectrics, lattice thermal conductivity, Seebeck coefficient, 2D materials, phonon Boltzmann transport, first principles
 
+## 2017
+
+### `2017_hirata_ice_water`
+- **Title:** Ab initio Ice, Dry Ice, and Liquid Water
+- **Authors:** So Hirata, Kandis Gilliard, Xiao He, Murat Keçeli, Jinjin Li, Michael A. Salim, Olaseni Sode, Kiyoshi Yagi
+- **Venue:** Fragmentation: Toward Accurate Calculations on Complex Molecular Systems, Wiley, 245–296 (2017), doi:10.1002/9781119129271.ch9
+- **Summary:** Reviews first-principles calculations of ice, solid carbon dioxide, and liquid water.
+- **Keywords:** fragmentation, ice, water, dry ice
+
 ## 2016
+
+### `2016_fang_oxide_nanoclusters`
+- **Title:** Benchmark Calculations of Energetic Properties of Groups 4 and 6 Transition Metal Oxide Nanoclusters Including Comparison to Density Functional Theory
+- **Authors:** Zongtang Fang, Johan Both, Shenggang Li, Shuwen Yue, Edoardo Aprà, Murat Keçeli, Albert F. Wagner, David A. Dixon
+- **Venue:** Journal of Chemical Theory and Computation 12, 3689–3710 (2016), doi:10.1021/acs.jctc.6b00464
+- **Summary:** Compares density functional calculations with benchmark energies for group 4 and 6 transition metal oxide nanoclusters.
+- **Keywords:** density functional theory, transition metals, nanoclusters
 
 ### `2016_keceli_sips_eigensolver_dftb.pdf`
 - **Title:** Shift-and-Invert Parallel Spectral Transformation Eigensolver: Massively Parallel Performance for Density-Functional Based Tight-Binding
@@ -275,7 +315,46 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 - **Summary:** Develops the SIPs shift-and-invert spectrum-slicing eigensolver for massively parallel architectures and demonstrates it on DFTB Hamiltonians of up to 128,000-atom carbon nanotubes, obtaining 330,000 eigenpairs in 190 s on 266,144 cores.
 - **Keywords:** eigensolvers, spectrum slicing, SLEPc, DFTB, tight-binding, carbon nanotubes, massively parallel, sparse linear algebra
 
+## 2014
+
+### `2014_hirata_fermi_response`
+- **Title:** Response to “Comment on ‘Fermi resonance in solid CO2 under pressure’” [J. Chem. Phys. 140, 177101 (2014)]
+- **Authors:** So Hirata, Olaseni Sode, Murat Keçeli, Kiyoshi Yagi, Jinjin Li
+- **Venue:** The Journal of Chemical Physics 140, 177102 (2014), doi:10.1063/1.4873692
+- **Summary:** Responds to a comment on the interpretation of Fermi resonance in compressed solid carbon dioxide.
+- **Keywords:** Fermi resonance, solid CO2, pressure
+
+## 2013
+
+### `2013_keceli_sulfur_lumping`
+- **Title:** Lumping analysis of sulfur pseudospecies in HiFi
+- **Authors:** Murat Keçeli, William H. Green
+- **Venue:** Technical report for BP (2013)
+- **Summary:** Examines how to group sulfur pseudospecies in HiFi.
+- **Keywords:** sulfur, lumping, HiFi
+
+### `2013_sode_fermi_resonance`
+- **Title:** Fermi resonance in solid CO2 under pressure
+- **Authors:** Olaseni Sode, Murat Keçeli, Kiyoshi Yagi, So Hirata
+- **Venue:** The Journal of Chemical Physics 138, 074501 (2013), doi:10.1063/1.4790537
+- **Summary:** Investigates the effect of pressure on Fermi resonance in solid carbon dioxide.
+- **Keywords:** Fermi resonance, solid CO2, pressure
+
 ## 2012
+
+### `2012_hermes_geometry_corrections`
+- **Title:** Size-extensive vibrational self-consistent field methods with anharmonic geometry corrections
+- **Authors:** Matthew R. Hermes, Murat Keçeli, So Hirata
+- **Venue:** The Journal of Chemical Physics 136, 234109 (2012), doi:10.1063/1.4729602
+- **Summary:** Incorporates anharmonic geometry corrections into size-extensive vibrational self-consistent field methods.
+- **Keywords:** anharmonicity, vibrational self-consistent field, geometry
+
+### `2012_yagi_optimized_coordinates`
+- **Title:** Optimized coordinates for anharmonic vibrational structure theories
+- **Authors:** Kiyoshi Yagi, Murat Keçeli, So Hirata
+- **Venue:** The Journal of Chemical Physics 137, 204118 (2012), doi:10.1063/1.4767776
+- **Summary:** Develops optimized coordinates for calculating anharmonic molecular vibrations.
+- **Keywords:** coordinate optimization, anharmonicity
 
 ### `2012_hirata_extensivity_crystals.pdf`
 - **Title:** Extensivity of Energy and Electronic and Vibrational Structure Methods for Crystals
@@ -284,7 +363,37 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 - **Summary:** Review presenting a pedagogical proof of the extensivity of crystal energies and deriving size-consistency guidelines—the extensive and intensive diagram theorems—for designing electronic and vibrational structure methods for solids.
 - **Keywords:** size extensivity, size consistency, many-body theory, crystals, diagrammatic methods, vibrational structure theory, review
 
+## 2011
+
+### `2011_keceli_size_extensive_vscf`
+- **Title:** Size-extensive vibrational self-consistent field method
+- **Authors:** Murat Keçeli, So Hirata
+- **Venue:** The Journal of Chemical Physics 135, 134108 (2011), doi:10.1063/1.3644895
+- **Summary:** Introduces a size-extensive formulation of the vibrational self-consistent field method.
+- **Keywords:** size extensivity, vibrational self-consistent field
+
 ## 2010
+
+### `2010_hirata_electron_correlation_solids`
+- **Title:** Electron Correlation in Solids: Delocalized and Localized Orbital Approaches
+- **Authors:** So Hirata, Olaseni Sode, Murat Keçeli, Toru Shiozaki
+- **Venue:** Accurate Condensed-Phase Quantum Chemistry, CRC Press, 129–161 (2010)
+- **Summary:** Compares localized and delocalized orbital approaches to electron correlation in solids.
+- **Keywords:** electron correlation, solids, orbitals
+
+### `2010_hirata_interstellar_chemistry`
+- **Title:** Computational Interstellar Chemistry
+- **Authors:** So Hirata, Peng-Dong Fan, Martin Head-Gordon, Muneaki Kamiya, Murat Keçeli, Timothy J. Lee, Toru Shiozaki, Jan Szczepanski, Martin Vala, Edward F. Valeev, Kiyoshi Yagi
+- **Venue:** Recent Advances in Spectroscopy: Astrophysical, Theoretical and Experimental Perspective, Springer, 21–30 (2010), doi:10.1007/978-3-642-10322-3_3
+- **Summary:** Reviews applications of computational chemistry to interstellar molecules and their spectra.
+- **Keywords:** astrochemistry, spectroscopy, interstellar molecules
+
+### `2010_keceli_polymer_frequencies`
+- **Title:** First-principles calculations on anharmonic vibrational frequencies of polyethylene and polyacetylene in the Γ approximation
+- **Authors:** Murat Keçeli, So Hirata, Kiyoshi Yagi
+- **Venue:** The Journal of Chemical Physics 133, 034110 (2010), doi:10.1063/1.3462238
+- **Summary:** Calculates anharmonic vibrational frequencies of polyethylene and polyacetylene in the Γ approximation.
+- **Keywords:** polyethylene, polyacetylene, vibrational frequencies
 
 ### `2010_keceli_fast_ccsd_extended_systems.pdf`
 - **Title:** Fast coupled-cluster singles and doubles for extended systems: Application to the anharmonic vibrational frequencies of polyethylene in the Γ approximation
@@ -327,6 +436,13 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 
 ## 2006
 
+### `2006_keceli_square_vortex_lattice`
+- **Title:** Tkachenko Modes of the Square Vortex Lattice in a two-component Bose-Einstein Condensate
+- **Authors:** Murat Keçeli, M. Özgür Oktel
+- **Venue:** Turkish Journal of Physics 30, 245–252 (2006), doi:10.55730/1300-0101.1671
+- **Summary:** Studies Tkachenko modes of a square vortex lattice in a two-component Bose–Einstein condensate.
+- **Keywords:** Bose–Einstein condensates, vortices, Tkachenko modes
+
 ### `2006_keceli_tkachenko_modes_two_component_bec.pdf`
 - **Title:** Tkachenko modes and structural phase transitions of the vortex lattice of a two-component Bose–Einstein condensate
 - **Authors:** M. Keçeli, M. Ö. Oktel
@@ -352,4 +468,3 @@ Entries are ordered newest → oldest. Summaries were written from the title and
 
 - `eaira-2025.pdf` and `tmd-thermal-conductivity-2025.pdf` were byte-identical duplicates of `2025_cappello_eaira.pdf` and `2025_kocabas_mos2_mose2_thermal_conductivity.pdf` and were moved to the Trash.
 - `2023_kocabas_gap_2d_thermal_properties_si.pdf` is supplementary material, not a separate paper.
-- Venue/year fields marked only with a year (EAIRA, red-teaming report, PETSc agent workflows) were taken from the PDF header; verify against the final published record before publishing on the site.

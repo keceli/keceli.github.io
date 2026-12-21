@@ -1,6 +1,6 @@
 ---
 title: "Coupled-Cluster and Many-Body Perturbation Study of Energies, Structures, and Phonon Dispersions of Solid Hydrogen Fluoride"
-authors: 
+authors:
   - "Olaseni Sode"
   - "Murat Keçeli"
   - "So Hirata"
@@ -13,9 +13,9 @@ doi: "10.1002/qua.22022"
 pdf: "/papers/2009_sode_solid_hf_coupled_cluster.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
-areas: 
+areas:
   - "quantum"
-keywords: 
+keywords:
   - "molecular crystals"
   - "solid hydrogen fluoride"
   - "coupled cluster"

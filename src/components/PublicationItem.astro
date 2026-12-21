@@ -10,7 +10,7 @@ interface Props {
 const { pub, showTopic = false } = Astro.props;
 const d = pub.data;
 const me = (a: string) => /ke[çc]eli/i.test(a);
-const typeLabel: Record<string, string> = { preprint: 'Preprint', report: 'Report', review: 'Review', supplement: 'Supplement', conference: 'Conference' };
+const typeLabel: Record<string, string> = { preprint: 'Preprint', report: 'Report', review: 'Review', supplement: 'Supplement', conference: 'Conference', chapter: 'Book chapter' };
 const searchText = `${d.title} ${d.authors.join(' ')} ${d.venue} ${d.keywords.join(' ')} ${d.topic}`.toLowerCase();
 ---
 

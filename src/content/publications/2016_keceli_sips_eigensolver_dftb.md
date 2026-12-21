@@ -1,6 +1,6 @@
 ---
 title: "Shift-and-Invert Parallel Spectral Transformation Eigensolver: Massively Parallel Performance for Density-Functional Based Tight-Binding"
-authors: 
+authors:
   - "Murat Keçeli"
   - "Hong Zhang"
   - "Peter Zapol"
@@ -16,10 +16,10 @@ pdf: "/papers/2016_keceli_sips_eigensolver_dftb.pdf"
 code: "https://github.com/keceli/SLEPc-SIPs"
 project: "eigensolvers-exascale-software"
 topic: "Eigensolvers & scientific software"
-areas: 
+areas:
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "eigensolvers"
   - "spectrum slicing"
   - "SLEPc"

@@ -1,6 +1,6 @@
 ---
 title: "Computation of the Thermal Expansion Coefficient of Graphene with Gaussian Approximation Potentials"
-authors: 
+authors:
   - "İlker Demiroğlu"
   - "Yenal Karaaslan"
   - "Tuğbey Kocabaş"
@@ -15,10 +15,10 @@ doi: "10.1021/acs.jpcc.1c01888"
 pdf: "/papers/2021_demiroglu_graphene_thermal_expansion_gap.pdf"
 project: "ml-potentials-2d-materials"
 topic: "ML potentials & 2D materials"
-areas: 
+areas:
   - "ai"
   - "quantum"
-keywords: 
+keywords:
   - "graphene"
   - "thermal expansion"
   - "Gaussian approximation potentials"

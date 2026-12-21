@@ -1,6 +1,6 @@
 ---
 title: "PluginPlay: Enabling Exascale Scientific Software One Module at a Time"
-authors: 
+authors:
   - "Ryan M. Richard"
   - "Kristopher Keipert"
   - "Jonathan Waldrop"
@@ -26,10 +26,10 @@ pdf: "/papers/2023_richard_pluginplay.pdf"
 code: "https://github.com/NWChemEx/PluginPlay"
 project: "eigensolvers-exascale-software"
 topic: "Eigensolvers & scientific software"
-areas: 
+areas:
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "scientific software engineering"
   - "modular frameworks"
   - "exascale"

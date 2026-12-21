@@ -1,6 +1,6 @@
 ---
 title: "Improving Usability and Productivity of PETSc with Agent-Based Workflows"
-authors: 
+authors:
   - "Barry Smith"
   - "Hong Zhang"
   - "Junchao Zhang"
@@ -18,10 +18,10 @@ pdf: "/papers/2026_smith_petsc_agent_workflows.pdf"
 code: "https://github.com/petsc/petscagent-bench"
 project: "ai-assistants-hpc"
 topic: "AI assistants & evaluation"
-areas: 
+areas:
   - "ai"
   - "hpc"
-keywords: 
+keywords:
   - "PETSc"
   - "LLM agents"
   - "retrieval-augmented generation"

@@ -1,6 +1,6 @@
 ---
 title: "Supplementary Materials — Gaussian Approximation Potentials for Accurate Thermal Properties of Two-Dimensional Materials"
-authors: 
+authors:
   - "Tuğbey Kocabaş"
   - "Murat Keçeli"
   - "Álvaro Vázquez-Mayagoitia"
@@ -13,10 +13,10 @@ pdf: "/papers/2023_kocabas_gap_2d_thermal_properties_si.pdf"
 code: "https://github.com/AI4Materials/2DM-GAP"
 project: "ml-potentials-2d-materials"
 topic: "ML potentials & 2D materials"
-areas: 
+areas:
   - "ai"
   - "quantum"
-keywords: 
+keywords:
   - "supplementary information"
   - "Gaussian approximation potentials"
   - "2D materials"

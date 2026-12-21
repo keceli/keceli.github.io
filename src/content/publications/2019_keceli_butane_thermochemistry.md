@@ -1,6 +1,6 @@
 ---
 title: "Automated Computational Thermochemistry for Butane Oxidation: A Prelude to Predictive Automated Combustion Kinetics"
-authors: 
+authors:
   - "Murat Keçeli"
   - "Sarah N. Elliott"
   - "Yi-Pei Li"
@@ -21,10 +21,10 @@ pdf: "/papers/2019_keceli_butane_thermochemistry.pdf"
 code: "https://github.com/PACChem/QTC"
 project: "automated-thermochemistry"
 topic: "Thermochemistry & kinetics"
-areas: 
+areas:
   - "quantum"
   - "hpc"
-keywords: 
+keywords:
   - "automated thermochemistry"
   - "combustion"
   - "butane oxidation"

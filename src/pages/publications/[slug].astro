@@ -1,4 +1,5 @@
 ---
+import { bibtex } from '../../data/bibtex';
 import { getCollection } from 'astro:content';
 import { isLive } from '../../data/site';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -20,8 +21,7 @@ const related = (await getCollection('publications'))
   .sort((a, b) => b.data.year - a.data.year)
   .slice(0, 4);
 const supplement = (await getCollection('publications')).find((p) => p.slug === `${pub.slug}_si`);
-const bibKey = pub.slug.replace(/[^a-z0-9]/gi, '_');
-const bib = `@article{${bibKey},\n  title = {${d.title}},\n  author = {${d.authors.join(' and ')}},\n  journal = {${d.venue}},\n  year = {${d.year}}${d.doi ? `,\n  doi = {${d.doi}}` : ''}${d.arxiv ? `,\n  eprint = {${d.arxiv}},\n  archivePrefix = {arXiv}` : ''}\n}`;
+const bib = bibtex(pub);
 ---
 
 <BaseLayout title={d.title} description={d.summary} type="article">

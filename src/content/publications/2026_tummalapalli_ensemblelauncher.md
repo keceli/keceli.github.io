@@ -1,6 +1,6 @@
 ---
 title: "Overcoming Orchestration Bottlenecks at Exascale: A Decentralized, Policy-Driven Approach for Sim-AI Ensembles"
-authors: 
+authors:
   - "Harikrishna Tummalapalli"
   - "Christine M. Simpson"
   - "Riccardo Balin"
@@ -16,10 +16,10 @@ arxiv: "2607.12211"
 pdf: "/papers/2026_tummalapalli_ensemblelauncher.pdf"
 project: "chemgraph-agents"
 topic: "AI agents & workflows"
-areas: 
+areas:
   - "hpc"
   - "ai"
-keywords: 
+keywords:
   - "workflow orchestration"
   - "exascale"
   - "Aurora"

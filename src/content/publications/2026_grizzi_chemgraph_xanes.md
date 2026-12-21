@@ -1,6 +1,6 @@
 ---
 title: "ChemGraph-XANES: An Agentic Framework for XANES Simulation and Curation"
-authors: 
+authors:
   - "Vitor F. Grizzi"
   - "Thang Duc Pham"
   - "Luke N. Pretzie"
@@ -18,11 +18,11 @@ pdf: "/papers/2026_grizzi_chemgraph_xanes.pdf"
 code: "https://github.com/argonne-lcf/ChemGraph"
 project: "chemgraph-agents"
 topic: "AI agents & workflows"
-areas: 
+areas:
   - "ai"
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "XANES"
   - "X-ray absorption spectroscopy"
   - "agentic AI"

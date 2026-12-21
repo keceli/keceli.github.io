@@ -1,6 +1,6 @@
 ---
 title: "VALENCE: A Massively Parallel Implementation of the Variational Subspace Valence Bond Method"
-authors: 
+authors:
   - "Graham D. Fletcher"
   - "Colleen Bertoni"
   - "Murat Keçeli"
@@ -14,10 +14,10 @@ pdf: "/papers/2019_fletcher_valence_vsvb.pdf"
 code: "https://github.com/VALENCE-software/VALENCE"
 project: "eigensolvers-exascale-software"
 topic: "Eigensolvers & scientific software"
-areas: 
+areas:
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "valence bond theory"
   - "VSVB"
   - "nonorthogonal orbitals"

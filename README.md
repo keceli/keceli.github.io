@@ -43,8 +43,8 @@ validated by `src/content/config.ts`. `publications` and `software` lists refere
 **Publications and software are generated, not hand-written.** The source of truth is the two catalogs in
 `public/papers/`:
 
-1. Drop the new PDF into `public/papers/` named `year_firstauthorlastname_shorttitle.pdf`.
-2. Add an entry to `public/papers/papers.md` (copy an existing block: title, authors, venue with DOI, role, summary, keywords).
+1. When available, drop the new PDF into `public/papers/` named `year_firstauthorlastname_shorttitle.pdf`.
+2. For metadata-only entries use the stem without a PDF extension. Set the optional **Year** field when the publication year differs from the original filename. Add an entry to `public/papers/papers.md` (copy an existing block: title, authors, venue with DOI, role, summary, keywords).
 3. Add the stem to `PAPER_MAP` in `scripts/generate_content.py` (project slug, topic, featured flag, type) and, if there is code, to `PAPER_CODE`.
 4. For software, add or edit a bullet in `public/papers/github_projects.md` under the right theme heading (the parser expects the exact `- **[owner/repo](url)** · language · ★stars · years · ~N commits by keceli · role` line followed by an indented description and `*Keywords:*` line).
 5. Run `npm run content` (or `python3 scripts/generate_content.py`) and rebuild.

@@ -1,6 +1,6 @@
 ---
 title: "Understanding the anharmonic vibrational structure of the carbon dioxide dimer"
-authors: 
+authors:
   - "Samuel Maystrovsky"
   - "Murat Keçeli"
   - "Olaseni Sode"
@@ -13,9 +13,9 @@ altmetric: "https://www.altmetric.com/details/59131328"
 pdf: "/papers/2019_maystrovsky_co2_dimer_anharmonic.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
-areas: 
+areas:
   - "quantum"
-keywords: 
+keywords:
   - "anharmonic vibrations"
   - "CO2 dimer"
   - "vibrational configuration interaction"

@@ -1,6 +1,6 @@
 ---
 title: "Tkachenko modes and structural phase transitions of the vortex lattice of a two-component Bose–Einstein condensate"
-authors: 
+authors:
   - "M. Keçeli"
   - "M. Ö. Oktel"
 venue: "Physical Review A 73, 023611 (2006)"
@@ -10,9 +10,9 @@ type: journal
 doi: "10.1103/PhysRevA.73.023611"
 pdf: "/papers/2006_keceli_tkachenko_modes_two_component_bec.pdf"
 topic: "Ultracold atoms"
-areas: 
+areas:
   - "quantum"
-keywords: 
+keywords:
   - "Bose-Einstein condensates"
   - "vortex lattices"
   - "Tkachenko modes"

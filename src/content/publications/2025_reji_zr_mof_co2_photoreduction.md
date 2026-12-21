@@ -1,6 +1,6 @@
 ---
 title: "Photochemical CO2 Reduction by a Postsynthetically Modified Zr-MOF"
-authors: 
+authors:
   - "Rosmi Reji"
   - "Juan P. Vizuet"
   - "Xiaoli Yan"
@@ -24,9 +24,9 @@ doi: "10.1021/acs.inorgchem.5c02600"
 altmetric: "https://www.altmetric.com/details/180781221"
 pdf: "/papers/2025_reji_zr_mof_co2_photoreduction.pdf"
 topic: "Materials & catalysis"
-areas: 
+areas:
   - "quantum"
-keywords: 
+keywords:
   - "metal-organic frameworks"
   - "CO2 reduction"
   - "photocatalysis"

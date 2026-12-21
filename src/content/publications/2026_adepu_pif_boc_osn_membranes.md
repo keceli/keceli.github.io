@@ -1,6 +1,6 @@
 ---
 title: "Microporous N-Boc-functionalized poly(isatin fluorene) thin-film composite membranes for hydrocarbon separations"
-authors: 
+authors:
   - "Vivek Adepu"
   - "Hongxing Kang"
   - "Alison R. Biery"
@@ -16,9 +16,9 @@ date: 2026-01-01
 type: journal
 doi: "10.1016/j.memsci.2026.126441"
 topic: "Materials & catalysis"
-areas: 
+areas:
   - "hpc"
-keywords: 
+keywords:
   - "organic solvent nanofiltration"
   - "polymer membranes"
   - "hydrocarbon separations"

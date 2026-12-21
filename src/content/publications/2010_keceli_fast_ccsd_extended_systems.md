@@ -1,6 +1,6 @@
 ---
 title: "Fast coupled-cluster singles and doubles for extended systems: Application to the anharmonic vibrational frequencies of polyethylene in the Γ approximation"
-authors: 
+authors:
   - "Murat Keçeli"
   - "So Hirata"
 venue: "Physical Review B 82, 115107 (2010)"
@@ -11,10 +11,10 @@ doi: "10.1103/PhysRevB.82.115107"
 pdf: "/papers/2010_keceli_fast_ccsd_extended_systems.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
-areas: 
+areas:
   - "quantum"
   - "hpc"
-keywords: 
+keywords:
   - "coupled cluster"
   - "periodic systems"
   - "Brillouin-zone sampling"

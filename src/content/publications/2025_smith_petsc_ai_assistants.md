@@ -1,6 +1,6 @@
 ---
 title: "AI Assistants to Enhance and Exploit the PETSc Knowledge Base"
-authors: 
+authors:
   - "Barry Smith"
   - "Junchao Zhang"
   - "Hong Zhang"
@@ -21,10 +21,10 @@ pdf: "/papers/2025_smith_petsc_ai_assistants.pdf"
 code: "https://github.com/petsc/petscagent-bench"
 project: "ai-assistants-hpc"
 topic: "AI assistants & evaluation"
-areas: 
+areas:
   - "ai"
   - "hpc"
-keywords: 
+keywords:
   - "PETSc"
   - "knowledge base"
   - "retrieval-augmented generation"

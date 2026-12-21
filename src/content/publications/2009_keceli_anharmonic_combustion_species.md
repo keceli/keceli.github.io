@@ -1,6 +1,6 @@
 ---
 title: "Anharmonic vibrational frequencies and vibrationally-averaged structures of key species in hydrocarbon combustion: HCO+, HCO, HNO, HOO, HOO−, CH3+, and CH3"
-authors: 
+authors:
   - "Murat Keçeli"
   - "Toru Shiozaki"
   - "Kiyoshi Yagi"
@@ -13,9 +13,9 @@ doi: "10.1080/00268970902889626"
 pdf: "/papers/2009_keceli_anharmonic_combustion_species.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
-areas: 
+areas:
   - "quantum"
-keywords: 
+keywords:
   - "anharmonic vibrational frequencies"
   - "combustion intermediates"
   - "radicals"

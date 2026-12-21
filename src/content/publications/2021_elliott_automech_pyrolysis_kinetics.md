@@ -1,6 +1,6 @@
 ---
 title: "Automated theoretical chemical kinetics: Predicting the kinetics for the initial stages of pyrolysis"
-authors: 
+authors:
   - "Sarah N. Elliott"
   - "Kevin B. Moore III"
   - "Andreas V. Copan"
@@ -18,10 +18,10 @@ pdf: "/papers/2021_elliott_automech_pyrolysis_kinetics.pdf"
 code: "https://github.com/Auto-Mech"
 project: "automated-thermochemistry"
 topic: "Thermochemistry & kinetics"
-areas: 
+areas:
   - "quantum"
   - "hpc"
-keywords: 
+keywords:
   - "AutoMech"
   - "automated kinetics"
   - "transition state theory"

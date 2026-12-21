@@ -1,6 +1,6 @@
 ---
 title: "Intro to HPC Bootcamp: Engaging New Communities Through Energy Justice Projects"
-authors: 
+authors:
   - "Mary Ann Leung"
   - "Katharine Cahill"
   - "Rebecca Hartman-Baker"
@@ -36,10 +36,10 @@ pdf: "/papers/2024_leung_intro_hpc_bootcamp.pdf"
 code: "https://github.com/keceli/IntroductionToHPCBootcamp"
 project: "education-outreach"
 topic: "Education & outreach"
-areas: 
+areas:
   - "hpc"
   - "ai"
-keywords: 
+keywords:
   - "HPC education"
   - "workforce development"
   - "energy justice"

@@ -43,7 +43,7 @@ const publications = defineCollection({
     venue: z.string(),
     year: z.number(),
     date: z.coerce.date(),
-    type: z.enum(['journal', 'conference', 'preprint', 'report', 'review', 'supplement']).default('journal'),
+    type: z.enum(['journal', 'chapter', 'conference', 'preprint', 'report', 'review', 'supplement']).default('journal'),
     doi: z.string().optional(),
     arxiv: z.string().optional(),
     altmetric: z.string().url().optional(),

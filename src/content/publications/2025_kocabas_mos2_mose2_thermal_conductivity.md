@@ -1,6 +1,6 @@
 ---
 title: "Thermal conductivity limits of MoS2 and MoSe2: Revisiting high-order anharmonic lattice dynamics with machine learning potentials"
-authors: 
+authors:
   - "Tuğbey Kocabaş"
   - "Murat Keçeli"
   - "Tanju Gürel"
@@ -14,10 +14,10 @@ doi: "10.1063/5.0300627"
 pdf: "/papers/2025_kocabas_mos2_mose2_thermal_conductivity.pdf"
 project: "ml-potentials-2d-materials"
 topic: "ML potentials & 2D materials"
-areas: 
+areas:
   - "ai"
   - "quantum"
-keywords: 
+keywords:
   - "thermal conductivity"
   - "transition metal dichalcogenides"
   - "MoS2"

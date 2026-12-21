@@ -1,6 +1,6 @@
 ---
 title: "The influence of surface functionalization on thermal transport and thermoelectric properties of MXene monolayers"
-authors: 
+authors:
   - "Sevil Sarikurt"
   - "Deniz Çakır"
   - "Murat Keçeli"
@@ -13,9 +13,9 @@ doi: "10.1039/c7nr09144c"
 pdf: "/papers/2018_sarikurt_mxene_thermal_thermoelectric.pdf"
 project: "ml-potentials-2d-materials"
 topic: "ML potentials & 2D materials"
-areas: 
+areas:
   - "quantum"
-keywords: 
+keywords:
   - "MXenes"
   - "thermoelectrics"
   - "lattice thermal conductivity"

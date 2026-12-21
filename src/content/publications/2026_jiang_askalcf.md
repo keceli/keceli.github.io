@@ -1,6 +1,6 @@
 ---
 title: "AskALCF: A Self-Improving Agentic System for Intelligent HPC User Support"
-authors: 
+authors:
   - "Jingyan Jiang"
   - "Akhilesh Bondapalli"
   - "Krishna Rauniyar"
@@ -18,10 +18,10 @@ type: conference
 arxiv: "2611.15700"
 project: "ai-assistants-hpc"
 topic: "AI assistants & evaluation"
-areas: 
+areas:
   - "ai"
   - "hpc"
-keywords: 
+keywords:
   - "HPC user support"
   - "retrieval-augmented generation"
   - "agentic AI"

@@ -1,6 +1,6 @@
 ---
 title: "Ansatz from nonlinear optics applied to trapped Bose–Einstein condensates"
-authors: 
+authors:
   - "Murat Keçeli"
   - "F. Ö. Ilday"
   - "M. Ö. Oktel"
@@ -11,9 +11,9 @@ type: journal
 doi: "10.1103/PhysRevA.75.035601"
 pdf: "/papers/2007_keceli_nonlinear_optics_ansatz_bec.pdf"
 topic: "Ultracold atoms"
-areas: 
+areas:
   - "quantum"
-keywords: 
+keywords:
   - "Bose-Einstein condensates"
   - "Gross-Pitaevskii equation"
   - "variational ansatz"

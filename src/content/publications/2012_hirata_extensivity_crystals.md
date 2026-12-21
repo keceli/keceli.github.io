@@ -1,6 +1,6 @@
 ---
 title: "Extensivity of Energy and Electronic and Vibrational Structure Methods for Crystals"
-authors: 
+authors:
   - "So Hirata"
   - "Murat Keçeli"
   - "Yu-ya Ohnishi"
@@ -14,9 +14,9 @@ doi: "10.1146/annurev-physchem-032511-143718"
 pdf: "/papers/2012_hirata_extensivity_crystals.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
-areas: 
+areas:
   - "quantum"
-keywords: 
+keywords:
   - "size extensivity"
   - "size consistency"
   - "many-body theory"

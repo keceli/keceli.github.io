@@ -1,6 +1,6 @@
 ---
 title: "SIESTA-SIPs: Massively Parallel Spectrum-Slicing Eigensolver for an Ab Initio Molecular Dynamics Package"
-authors: 
+authors:
   - "Murat Keçeli"
   - "Fabiano Corsetti"
   - "Carmen Campos"
@@ -19,10 +19,10 @@ pdf: "/papers/2018_keceli_siesta_sips.pdf"
 code: "https://github.com/keceli/siesta-sips"
 project: "eigensolvers-exascale-software"
 topic: "Eigensolvers & scientific software"
-areas: 
+areas:
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "eigensolvers"
   - "spectrum slicing"
   - "SIESTA"

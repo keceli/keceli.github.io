@@ -1,12 +1,17 @@
 ---
 title: "AskHPC: A ChatBot for High Performance Computing User Support"
-authors: 
+authors:
   - "Akhilesh Bondapalli"
   - "Huihuo Zheng"
   - "Oluwaseun T. Ajayi"
   - "Murat Keçeli"
   - "Haritha Siddabathuni Som"
   - "Taylor Childers"
+  - "Lisa Childers"
+  - "Yasaman Ghadar"
+  - "Michael Papka"
+  - "Venkatram Vishwanath"
+  - "Rong Ge"
 venue: "SC Workshops '25 (2025)"
 year: 2025
 date: 2025-01-01
@@ -16,10 +21,10 @@ pdf: "/papers/2025_bondapalli_askhpc.pdf"
 code: "https://github.com/argonne-lcf/HPCBot"
 project: "ai-assistants-hpc"
 topic: "AI assistants & evaluation"
-areas: 
+areas:
   - "ai"
   - "hpc"
-keywords: 
+keywords:
   - "HPC user support"
   - "chatbot"
   - "retrieval-augmented generation"

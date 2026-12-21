@@ -1,6 +1,6 @@
 ---
 title: "From NWChem to NWChemEx: Evolving with the Computational Chemistry Landscape"
-authors: 
+authors:
   - "Karol Kowalski"
   - "Raymond Bair"
   - "Nicholas P. Bauman"
@@ -39,10 +39,10 @@ altmetric: "https://www.altmetric.com/details/103111966"
 pdf: "/papers/2021_kowalski_nwchem_to_nwchemex.pdf"
 project: "eigensolvers-exascale-software"
 topic: "Eigensolvers & scientific software"
-areas: 
+areas:
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "NWChem"
   - "NWChemEx"
   - "exascale computing"

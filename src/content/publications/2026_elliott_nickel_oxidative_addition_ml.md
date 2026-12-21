@@ -1,6 +1,6 @@
 ---
 title: "Data-Driven Discovery of Structure–Reactivity Relationships in Oxidative Addition at Zerovalent Nickel Centers"
-authors: 
+authors:
   - "Sarah N. Elliott"
   - "Rosmi Reji"
   - "Qingzhi Chen"
@@ -18,11 +18,11 @@ type: preprint
 doi: "10.26434/chemrxiv.15004105/v2"
 project: "photocarboxylation"
 topic: "Materials & catalysis"
-areas: 
+areas:
   - "ai"
   - "hpc"
   - "quantum"
-keywords: 
+keywords:
   - "nickel catalysis"
   - "CO2 insertion"
   - "reductive carboxylation"

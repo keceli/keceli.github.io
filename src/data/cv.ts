@@ -1,5 +1,5 @@
 // Structured CV data used by /cv, /students, and the home page.
-// Source: Murat_Keceli_CV LaTeX sources (updated September 2026).
+// Source: Murat_Keceli_CV LaTeX sources (updated December 2026).
 
 export const education = [
   { degree: 'Ph.D. in Chemical Physics', place: 'University of Illinois at Urbana-Champaign', year: '2012', note: 'Advisor: So Hirata. Thesis: Vibrational Many-Body Methods for Molecules and Extended Systems.' },
@@ -28,6 +28,7 @@ export const service = [
   'ALCF Allocations Committee, 2024 – 2025',
   'ALCF Workshops Organization Committee, 2023 – 2025',
   'Co-organizer, AI for Chemistry and Materials Hands-on Series, 2023',
+  'Organizing committee, ALCF INCITE Hackathon, May 2024',
   'ALCF Software Committee, 2020 – 2023',
   'ATPESC (Argonne Training Program on Extreme-Scale Computing) review committee, 2018 – 2025',
   'INCITE computational-readiness reviewer since 2018; observer, INCITE science panel, 2023',
