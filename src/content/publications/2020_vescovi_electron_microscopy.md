@@ -9,11 +9,13 @@ authors:
   - "Narayanan Kasthuri"
   - "Thomas D. Uram"
   - "Nicola Ferrier"
-venue: "IEEE/ACM XLOOP, 16–22 (2020)"
+venue: "IEEE/ACM XLOOP, 16–22 (2020), arXiv:2011.03204"
 year: 2020
 date: 2020-01-01
 type: conference
 doi: "10.1109/xloop51963.2020.00008"
+arxiv: "2011.03204"
+pdf: "/papers/2020_vescovi_electron_microscopy.pdf"
 topic: "Scientific imaging & connectomics"
 areas:
   - "hpc"

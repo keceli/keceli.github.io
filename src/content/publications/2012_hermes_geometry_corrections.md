@@ -9,6 +9,7 @@ year: 2012
 date: 2012-01-01
 type: journal
 doi: "10.1063/1.4729602"
+pdf: "/papers/2012_hermes_geometry_corrections.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
 areas:

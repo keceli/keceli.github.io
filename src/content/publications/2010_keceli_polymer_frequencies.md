@@ -9,6 +9,7 @@ year: 2010
 date: 2010-01-01
 type: journal
 doi: "10.1063/1.3462238"
+pdf: "/papers/2010_keceli_polymer_frequencies.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
 areas:

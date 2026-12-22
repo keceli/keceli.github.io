@@ -1,4 +1,5 @@
 ---
+import PaperPdf from './PaperPdf.astro';
 import type { CollectionEntry } from 'astro:content';
 import Icon from './Icon.astro';
 import { areaLabels, isLive } from '../data/site';
@@ -30,7 +31,7 @@ const searchText = `${d.title} ${d.authors.join(' ')} ${d.venue} ${d.keywords.jo
       {showTopic && <span class="tag tag-outline">{d.topic}</span>}
       {d.doi && <a href={`https://doi.org/${d.doi}`} rel="noopener">DOI</a>}
       {d.arxiv && <a href={`https://arxiv.org/abs/${d.arxiv}`} rel="noopener">arXiv</a>}
-      {d.pdf && <a href={d.pdf}>PDF</a>}
+      <PaperPdf data={d} />
       {d.altmetric && <a href={d.altmetric} rel="noopener">Altmetric</a>}
       {d.code && <a href={d.code} rel="noopener">Code</a>}
       {d.project && isLive('research') && <a href={`/research/${d.project}/`}>Project</a>}

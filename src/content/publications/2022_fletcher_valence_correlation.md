@@ -10,6 +10,7 @@ year: 2022
 date: 2022-01-01
 type: journal
 doi: "10.1063/5.0098146"
+pdf: "/papers/2022_fletcher_valence_correlation.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
 areas:

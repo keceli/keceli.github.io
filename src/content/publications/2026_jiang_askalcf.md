@@ -16,6 +16,7 @@ year: 2026
 date: 2026-01-01
 type: conference
 arxiv: "2611.15700"
+pdf: "/papers/2026_jiang_askalcf.pdf"
 project: "ai-assistants-hpc"
 topic: "AI assistants & evaluation"
 areas:

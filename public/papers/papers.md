@@ -186,7 +186,7 @@ Entries are ordered newest → oldest. Entries without a local PDF use the publi
 
 ## 2022
 
-### `2022_fletcher_valence_correlation`
+### `2022_fletcher_valence_correlation.pdf`
 - **Title:** Prediction of correlation energies using variational subspace valence bond
 - **Authors:** Graham D. Fletcher, Colleen Bertoni, Murat Keçeli, Michael J. D’Mello
 - **Venue:** The Journal of Chemical Physics 157, 124104 (2022), doi:10.1063/5.0098146
@@ -226,10 +226,10 @@ Entries are ordered newest → oldest. Entries without a local PDF use the publi
 
 ## 2020
 
-### `2020_vescovi_electron_microscopy`
+### `2020_vescovi_electron_microscopy.pdf`
 - **Title:** Toward an Automated HPC Pipeline for Processing Large Scale Electron Microscopy Data
 - **Authors:** Rafael Vescovi, Hanyu Li, Jeffery Kinnison, Murat Keçeli, Misha Salim, Narayanan Kasthuri, Thomas D. Uram, Nicola Ferrier
-- **Venue:** IEEE/ACM XLOOP, 16–22 (2020), doi:10.1109/xloop51963.2020.00008
+- **Venue:** IEEE/ACM XLOOP, 16–22 (2020), arXiv:2011.03204, doi:10.1109/xloop51963.2020.00008
 - **Summary:** Describes a workflow for automating the processing of large electron microscopy datasets on supercomputers.
 - **Keywords:** electron microscopy, HPC, automation
 
@@ -317,7 +317,7 @@ Entries are ordered newest → oldest. Entries without a local PDF use the publi
 
 ## 2014
 
-### `2014_hirata_fermi_response`
+### `2014_hirata_fermi_response.pdf`
 - **Title:** Response to “Comment on ‘Fermi resonance in solid CO2 under pressure’” [J. Chem. Phys. 140, 177101 (2014)]
 - **Authors:** So Hirata, Olaseni Sode, Murat Keçeli, Kiyoshi Yagi, Jinjin Li
 - **Venue:** The Journal of Chemical Physics 140, 177102 (2014), doi:10.1063/1.4873692
@@ -333,7 +333,7 @@ Entries are ordered newest → oldest. Entries without a local PDF use the publi
 - **Summary:** Examines how to group sulfur pseudospecies in HiFi.
 - **Keywords:** sulfur, lumping, HiFi
 
-### `2013_sode_fermi_resonance`
+### `2013_sode_fermi_resonance.pdf`
 - **Title:** Fermi resonance in solid CO2 under pressure
 - **Authors:** Olaseni Sode, Murat Keçeli, Kiyoshi Yagi, So Hirata
 - **Venue:** The Journal of Chemical Physics 138, 074501 (2013), doi:10.1063/1.4790537
@@ -342,14 +342,14 @@ Entries are ordered newest → oldest. Entries without a local PDF use the publi
 
 ## 2012
 
-### `2012_hermes_geometry_corrections`
+### `2012_hermes_geometry_corrections.pdf`
 - **Title:** Size-extensive vibrational self-consistent field methods with anharmonic geometry corrections
 - **Authors:** Matthew R. Hermes, Murat Keçeli, So Hirata
 - **Venue:** The Journal of Chemical Physics 136, 234109 (2012), doi:10.1063/1.4729602
 - **Summary:** Incorporates anharmonic geometry corrections into size-extensive vibrational self-consistent field methods.
 - **Keywords:** anharmonicity, vibrational self-consistent field, geometry
 
-### `2012_yagi_optimized_coordinates`
+### `2012_yagi_optimized_coordinates.pdf`
 - **Title:** Optimized coordinates for anharmonic vibrational structure theories
 - **Authors:** Kiyoshi Yagi, Murat Keçeli, So Hirata
 - **Venue:** The Journal of Chemical Physics 137, 204118 (2012), doi:10.1063/1.4767776
@@ -365,7 +365,7 @@ Entries are ordered newest → oldest. Entries without a local PDF use the publi
 
 ## 2011
 
-### `2011_keceli_size_extensive_vscf`
+### `2011_keceli_size_extensive_vscf.pdf`
 - **Title:** Size-extensive vibrational self-consistent field method
 - **Authors:** Murat Keçeli, So Hirata
 - **Venue:** The Journal of Chemical Physics 135, 134108 (2011), doi:10.1063/1.3644895
@@ -376,8 +376,8 @@ Entries are ordered newest → oldest. Entries without a local PDF use the publi
 
 ### `2010_hirata_electron_correlation_solids`
 - **Title:** Electron Correlation in Solids: Delocalized and Localized Orbital Approaches
-- **Authors:** So Hirata, Olaseni Sode, Murat Keçeli, Toru Shiozaki
-- **Venue:** Accurate Condensed-Phase Quantum Chemistry, CRC Press, 129–161 (2010)
+- **Authors:** So Hirata, Olaseni Sode, Murat Keçeli, Tomomi Shimazaki
+- **Venue:** Accurate Condensed-Phase Quantum Chemistry, CRC Press, 147–180 (2010), doi:10.1201/9781439808375-11
 - **Summary:** Compares localized and delocalized orbital approaches to electron correlation in solids.
 - **Keywords:** electron correlation, solids, orbitals
 
@@ -388,7 +388,7 @@ Entries are ordered newest → oldest. Entries without a local PDF use the publi
 - **Summary:** Reviews applications of computational chemistry to interstellar molecules and their spectra.
 - **Keywords:** astrochemistry, spectroscopy, interstellar molecules
 
-### `2010_keceli_polymer_frequencies`
+### `2010_keceli_polymer_frequencies.pdf`
 - **Title:** First-principles calculations on anharmonic vibrational frequencies of polyethylene and polyacetylene in the Γ approximation
 - **Authors:** Murat Keçeli, So Hirata, Kiyoshi Yagi
 - **Venue:** The Journal of Chemical Physics 133, 034110 (2010), doi:10.1063/1.3462238

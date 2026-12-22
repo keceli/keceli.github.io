@@ -9,6 +9,7 @@ year: 2012
 date: 2012-01-01
 type: journal
 doi: "10.1063/1.4767776"
+pdf: "/papers/2012_yagi_optimized_coordinates.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
 areas:

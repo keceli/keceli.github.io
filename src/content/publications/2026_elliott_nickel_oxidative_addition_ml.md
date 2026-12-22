@@ -16,6 +16,7 @@ year: 2026
 date: 2026-01-01
 type: preprint
 doi: "10.26434/chemrxiv.15004105/v2"
+pdf: "/papers/2026_elliott_nickel_oxidative_addition_ml.pdf"
 project: "photocarboxylation"
 topic: "Materials & catalysis"
 areas:

@@ -11,6 +11,7 @@ year: 2014
 date: 2014-01-01
 type: journal
 doi: "10.1063/1.4873692"
+pdf: "/papers/2014_hirata_fermi_response.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
 areas:

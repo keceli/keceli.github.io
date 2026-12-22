@@ -8,6 +8,7 @@ year: 2011
 date: 2011-01-01
 type: journal
 doi: "10.1063/1.3644895"
+pdf: "/papers/2011_keceli_size_extensive_vscf.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
 areas:

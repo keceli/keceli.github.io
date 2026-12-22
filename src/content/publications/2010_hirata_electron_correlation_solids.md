@@ -4,11 +4,12 @@ authors:
   - "So Hirata"
   - "Olaseni Sode"
   - "Murat Keçeli"
-  - "Toru Shiozaki"
-venue: "Accurate Condensed-Phase Quantum Chemistry, CRC Press, 129–161 (2010)"
+  - "Tomomi Shimazaki"
+venue: "Accurate Condensed-Phase Quantum Chemistry, CRC Press, 147–180 (2010)"
 year: 2010
 date: 2010-01-01
 type: chapter
+doi: "10.1201/9781439808375-11"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
 areas:

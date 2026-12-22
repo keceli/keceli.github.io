@@ -10,6 +10,7 @@ year: 2013
 date: 2013-01-01
 type: journal
 doi: "10.1063/1.4790537"
+pdf: "/papers/2013_sode_fermi_resonance.pdf"
 project: "anharmonic-vibrations"
 topic: "Vibrational & electronic structure theory"
 areas:

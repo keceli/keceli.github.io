@@ -1,4 +1,5 @@
 ---
+import PaperPdf from '../../components/PaperPdf.astro';
 import { bibtex } from '../../data/bibtex';
 import { getCollection } from 'astro:content';
 import { isLive } from '../../data/site';
@@ -36,7 +37,7 @@ const bib = bibtex(pub);
       {d.type !== 'journal' && <span class="tag tag-outline">{d.type}</span>}
       {d.doi && <a class="btn btn-primary btn-sm" href={`https://doi.org/${d.doi}`} rel="noopener"><Icon name="external" /> Publisher (DOI)</a>}
       {d.arxiv && <a class="btn btn-ghost btn-sm" href={`https://arxiv.org/abs/${d.arxiv}`} rel="noopener"><Icon name="external" /> arXiv</a>}
-      {d.pdf && <a class="btn btn-ghost btn-sm" href={d.pdf}><Icon name="pdf" /> PDF</a>}
+      <PaperPdf data={d} button />
         {d.altmetric && <a class="btn btn-ghost btn-sm" href={d.altmetric} rel="noopener"><Icon name="external" /> Altmetric</a>}
       {supplement?.data.pdf && <a class="btn btn-ghost btn-sm" href={supplement.data.pdf}><Icon name="pdf" /> Supplement</a>}
       {d.code && <a class="btn btn-ghost btn-sm" href={d.code} rel="noopener"><Icon name="code" /> Code</a>}
